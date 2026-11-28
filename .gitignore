@@ -1,0 +1,20 @@
+# Godot 4 local cache & editor metadata
+.godot/
+*.translation
+.mono/
+data_*/
+mono_crash.*.json
+
+# Python / tooling caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# OS & IDE clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.tmp
+*.log
+.vscode/

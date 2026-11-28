@@ -1,0 +1,159 @@
+{
+  "id": "game_mighty_bowser",
+  "name": "The Mighty Bowser",
+  "subtitle": "Super Mario #71411",
+  "theme": "Gaming",
+  "box_color": "#1fa83b",
+  "accent_color": "#e06d14",
+  "steps": 4,
+  "shop_price": 60,
+  "description": "Towering horned Koopa king featuring a spiked green shell, fiery orange mane, and expressive eyes.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x2",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x2",
+      "color": "crown_yellow",
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "frog_green",
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "frog_green",
+      "x": 1,
+      "y": 5,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x2",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 5,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x2",
+      "color": "crown_yellow",
+      "x": 3,
+      "y": 5,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "fox_orange",
+      "x": 1,
+      "y": 8,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1_snot",
+      "color": "frog_green",
+      "x": 1,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1_snot",
+      "color": "frog_green",
+      "x": 2,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x2",
+      "color": "fox_orange",
+      "x": 1,
+      "y": 14,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x2",
+      "color": "fox_orange",
+      "x": 2,
+      "y": 14,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 4,
+      "brick": "cone_1x1",
+      "color": "pure_white",
+      "x": 0,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "cone_1x1",
+      "color": "pure_white",
+      "x": 3,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_round_1x1_eye",
+      "color": "pure_white",
+      "x": 1,
+      "y": 11,
+      "z": 2,
+      "rot": 0,
+      "attach": "front"
+    },
+    {
+      "step": 4,
+      "brick": "tile_round_1x1_eye",
+      "color": "pure_white",
+      "x": 2,
+      "y": 11,
+      "z": 2,
+      "rot": 0,
+      "attach": "front"
+    }
+  ]
+}

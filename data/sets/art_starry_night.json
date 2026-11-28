@@ -1,0 +1,319 @@
+{
+  "id": "art_starry_night",
+  "name": "Van Gogh Starry Night",
+  "subtitle": "Ideas #21333",
+  "theme": "Botanicals & Art",
+  "box_color": "#183064",
+  "accent_color": "#e8b614",
+  "steps": 7,
+  "shop_price": 275,
+  "description": "3D textured brick homage to Van Gogh with swirling cobalt sky, glowing yellow moon, and dark cypress.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "penguin_black",
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x3",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x3",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1",
+      "color": "dark_green",
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1",
+      "color": "navy_blue",
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1",
+      "color": "bugatti_azure",
+      "x": 3,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1",
+      "color": "warm_tan",
+      "x": 4,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 5,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "dark_green",
+      "x": 1,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "bugatti_azure",
+      "x": 2,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "sky_cyan",
+      "x": 3,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "navy_blue",
+      "x": 4,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 5,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x1",
+      "color": "navy_blue",
+      "x": 1,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x1",
+      "color": "sky_cyan",
+      "x": 2,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x1",
+      "color": "pure_white",
+      "x": 3,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "crown_yellow",
+      "x": 4,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 5,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "navy_blue",
+      "x": 1,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "bugatti_azure",
+      "x": 2,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "brick_1x1",
+      "color": "sky_cyan",
+      "x": 3,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "brick_1x1",
+      "color": "crown_yellow",
+      "x": 4,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 5,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "navy_blue",
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_1x4",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 16,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 7,
+      "brick": "plate_1x2",
+      "color": "penguin_black",
+      "x": 4,
+      "y": 16,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 7,
+      "brick": "tile_1x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 17,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 7,
+      "brick": "tile_1x2",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 17,
+      "z": 1,
+      "rot": 90
+    }
+  ]
+}

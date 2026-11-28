@@ -1,0 +1,122 @@
+{
+  "id": "mc_pale_garden",
+  "name": "The Pale Garden",
+  "subtitle": "Minecraft #21586",
+  "theme": "Minecraft",
+  "is_complex": false,
+  "box_color": "#8d96a3",
+  "accent_color": "#383e4c",
+  "steps": 4,
+  "shop_price": 60,
+  "description": "Atmospheric misty pale oak forest built in muted silver-grey timber and glowing creaking eyes.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x6",
+      "color": "light_grey",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x4",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "arch_1x4",
+      "color": "fox_orange",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "dark_slate",
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_4x4",
+      "color": "fox_orange",
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 5,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x4",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 7,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "slope_2x2",
+      "color": "fox_orange",
+      "x": 2,
+      "y": 8,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "cylinder_1x1",
+      "color": "dark_slate",
+      "x": 5,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "trans_blue",
+      "x": 5,
+      "y": 4,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_grille_1x2",
+      "color": "fox_orange",
+      "x": 0,
+      "y": 5,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_2x2",
+      "color": "fox_orange",
+      "x": 1,
+      "y": 11,
+      "z": 0,
+      "rot": 0
+    }
+  ]
+}

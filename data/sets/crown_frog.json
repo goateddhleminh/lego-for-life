@@ -1,0 +1,249 @@
+{
+  "id": "crown_frog",
+  "name": "Crown Frog",
+  "subtitle": "Pond Royalty Starter Set",
+  "box_color": "#26843c",
+  "accent_color": "#ffcf1c",
+  "steps": 6,
+  "shop_price": 60,
+  "description": "A brick-built frog perched on a blue water lily plate, complete with folded legs, googly eyes, and a golden crown.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "royal_blue",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "pure_white",
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "lime_green",
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "slope_inv_1x2",
+      "color": "pure_white",
+      "x": 1,
+      "y": 4,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "slope_inv_1x2",
+      "color": "pure_white",
+      "x": 2,
+      "y": 4,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "slope_1x2",
+      "color": "lime_green",
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "slope_1x2",
+      "color": "lime_green",
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "lime_green",
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x2",
+      "color": "frog_green",
+      "x": 1,
+      "y": 4,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "plate_2x4",
+      "color": "lime_green",
+      "x": 1,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_1x2",
+      "color": "lime_green",
+      "x": 1,
+      "y": 7,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x1",
+      "color": "dark_green",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x1",
+      "color": "dark_green",
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_1x2",
+      "color": "frog_green",
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_1x2",
+      "color": "frog_green",
+      "x": 3,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "slope_1x2",
+      "color": "frog_green",
+      "x": 0,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "slope_1x2",
+      "color": "frog_green",
+      "x": 3,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "slope_1x2",
+      "color": "dark_green",
+      "x": 1,
+      "y": 8,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "slope_1x2",
+      "color": "dark_green",
+      "x": 2,
+      "y": 8,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1_snot",
+      "color": "frog_green",
+      "x": 1,
+      "y": 8,
+      "z": 2,
+      "rot": 270
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1_snot",
+      "color": "frog_green",
+      "x": 2,
+      "y": 8,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "slope_1x2",
+      "color": "frog_green",
+      "x": 1,
+      "y": 8,
+      "z": 0,
+      "rot": 180
+    },
+    {
+      "step": 5,
+      "brick": "slope_1x2",
+      "color": "frog_green",
+      "x": 2,
+      "y": 8,
+      "z": 0,
+      "rot": 180
+    },
+    {
+      "step": 6,
+      "brick": "tile_round_1x1_eye",
+      "color": "pure_white",
+      "x": 1,
+      "y": 8,
+      "z": 2,
+      "rot": 0,
+      "attach": "left"
+    },
+    {
+      "step": 6,
+      "brick": "tile_round_1x1_eye",
+      "color": "pure_white",
+      "x": 2,
+      "y": 8,
+      "z": 2,
+      "rot": 0,
+      "attach": "right"
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_2x2",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    }
+  ],
+  "theme": "Studio Originals"
+}

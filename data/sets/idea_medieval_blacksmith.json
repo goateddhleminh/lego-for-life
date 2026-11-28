@@ -1,0 +1,266 @@
+{
+  "id": "idea_medieval_blacksmith",
+  "name": "The Medieval Blacksmith",
+  "subtitle": "Ideas #21325",
+  "theme": "Space & Icons",
+  "is_complex": false,
+  "box_color": "#c9b07e",
+  "accent_color": "#1f57d1",
+  "steps": 7,
+  "shop_price": 140,
+  "description": "Half-timbered medieval workshop featuring stone forge, shingled blue roof, and blooming apple tree.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x6",
+      "color": "olive_green",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x4",
+      "color": "warm_tan",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "arch_1x4",
+      "color": "wood_brown",
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x3",
+      "color": "warm_tan",
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_4x6",
+      "color": "frog_green",
+      "x": 0,
+      "y": 7,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x3",
+      "color": "wood_brown",
+      "x": 1,
+      "y": 8,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x3",
+      "color": "warm_tan",
+      "x": 3,
+      "y": 8,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "tile_grille_1x2",
+      "color": "trans_blue",
+      "x": 0,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "tile_grille_1x2",
+      "color": "trans_blue",
+      "x": 5,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_4x4",
+      "color": "royal_blue",
+      "x": 1,
+      "y": 11,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "warm_tan",
+      "x": 2,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "wood_brown",
+      "x": 2,
+      "y": 15,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "slope_2x2",
+      "color": "royal_blue",
+      "x": 1,
+      "y": 18,
+      "z": 0,
+      "rot": 270
+    },
+    {
+      "step": 4,
+      "brick": "slope_2x2",
+      "color": "royal_blue",
+      "x": 3,
+      "y": 18,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "cylinder_1x1",
+      "color": "wood_brown",
+      "x": 0,
+      "y": 9,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 5,
+      "y": 9,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "frog_green",
+      "x": 0,
+      "y": 12,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "cone_2x2",
+      "color": "royal_blue",
+      "x": 2,
+      "y": 21,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "cone_1x1",
+      "color": "frog_green",
+      "x": 2,
+      "y": 25,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x2",
+      "color": "wood_brown",
+      "x": 0,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "brick_1x2",
+      "color": "wood_brown",
+      "x": 5,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "tile_1x2",
+      "color": "frog_green",
+      "x": 2,
+      "y": 12,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x1_cheese",
+      "color": "frog_green",
+      "x": 1,
+      "y": 12,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x1_cheese",
+      "color": "frog_green",
+      "x": 4,
+      "y": 12,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "cone_1x1",
+      "color": "frog_green",
+      "x": 0,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "cone_1x1",
+      "color": "frog_green",
+      "x": 5,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 13,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 3,
+      "y": 13,
+      "z": 3,
+      "rot": 0
+    }
+  ]
+}

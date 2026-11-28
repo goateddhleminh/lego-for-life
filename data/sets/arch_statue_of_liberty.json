@@ -1,0 +1,202 @@
+{
+  "id": "arch_statue_of_liberty",
+  "name": "Statue of Liberty",
+  "subtitle": "Architecture #21042",
+  "theme": "Architecture",
+  "box_color": "#6d947a",
+  "accent_color": "#c9b07e",
+  "steps": 5,
+  "shop_price": 60,
+  "description": "Sand-green monument standing proudly atop a stepped sandstone pedestal with golden torch crown.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "warm_tan",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "sand_green",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "sand_green",
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "sand_green",
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "sand_green",
+      "x": 3,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_1x1",
+      "color": "pearl_gold",
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_1x1",
+      "color": "pearl_gold",
+      "x": 3,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_1x1",
+      "color": "pearl_gold",
+      "x": 0,
+      "y": 4,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_1x1",
+      "color": "pearl_gold",
+      "x": 3,
+      "y": 4,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_4x4",
+      "color": "sand_green",
+      "x": 0,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "sand_green",
+      "x": 1,
+      "y": 6,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x1_cheese",
+      "color": "pearl_gold",
+      "x": 0,
+      "y": 6,
+      "z": 1,
+      "rot": 270
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x1_cheese",
+      "color": "pearl_gold",
+      "x": 3,
+      "y": 6,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "slope_1x1_cheese",
+      "color": "pearl_gold",
+      "x": 0,
+      "y": 6,
+      "z": 2,
+      "rot": 270
+    },
+    {
+      "step": 4,
+      "brick": "slope_1x1_cheese",
+      "color": "pearl_gold",
+      "x": 3,
+      "y": 6,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "plate_2x2",
+      "color": "pearl_gold",
+      "x": 1,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_2x2",
+      "color": "sand_green",
+      "x": 1,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_2x2",
+      "color": "sand_green",
+      "x": 1,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_2x2",
+      "color": "sand_green",
+      "x": 1,
+      "y": 14,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "cone_2x2",
+      "color": "pearl_gold",
+      "x": 1,
+      "y": 17,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "cone_1x1",
+      "color": "pearl_gold",
+      "x": 1,
+      "y": 21,
+      "z": 1,
+      "rot": 0
+    }
+  ]
+}

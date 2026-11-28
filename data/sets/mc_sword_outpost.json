@@ -1,0 +1,157 @@
+{
+  "id": "mc_sword_outpost",
+  "name": "The Sword Outpost",
+  "subtitle": "Minecraft #21244",
+  "theme": "Minecraft",
+  "box_color": "#1ea6d6",
+  "accent_color": "#8d96a3",
+  "steps": 4,
+  "shop_price": 60,
+  "description": "Hillside Minecraft outpost anchored by a towering brick-built Diamond Sword monument.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "frog_green",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "frog_green",
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x2",
+      "color": "sky_cyan",
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_1x2",
+      "color": "sky_cyan",
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x4",
+      "color": "light_grey",
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "dark_slate",
+      "x": 3,
+      "y": 2,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x2",
+      "color": "wood_brown",
+      "x": 2,
+      "y": 5,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "plate_1x4",
+      "color": "teal_cyan",
+      "x": 1,
+      "y": 8,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x2",
+      "color": "sky_cyan",
+      "x": 2,
+      "y": 9,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x2",
+      "color": "trans_blue",
+      "x": 2,
+      "y": 12,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x2",
+      "color": "sky_cyan",
+      "x": 2,
+      "y": 15,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x1_cheese",
+      "color": "trans_blue",
+      "x": 2,
+      "y": 18,
+      "z": 1,
+      "rot": 270
+    },
+    {
+      "step": 4,
+      "brick": "slope_1x1_cheese",
+      "color": "trans_blue",
+      "x": 3,
+      "y": 18,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x1",
+      "color": "wood_brown",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 5,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_2x2",
+      "color": "frog_green",
+      "x": 0,
+      "y": 9,
+      "z": 0,
+      "rot": 0
+    }
+  ]
+}

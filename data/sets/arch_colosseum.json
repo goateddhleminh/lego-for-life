@@ -1,0 +1,256 @@
+{
+  "id": "arch_colosseum",
+  "name": "Roman Colosseum",
+  "subtitle": "Icons #10276",
+  "theme": "Architecture",
+  "box_color": "#c9b07e",
+  "accent_color": "#9c8254",
+  "steps": 6,
+  "shop_price": 140,
+  "description": "Multi-tiered ancient Roman amphitheater sculpted with stacked travertine sandstone arches.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "olive_green",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "olive_green",
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "arch_1x3",
+      "color": "warm_tan",
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "arch_1x3",
+      "color": "warm_tan",
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "arch_1x3",
+      "color": "warm_tan",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "arch_1x3",
+      "color": "warm_tan",
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_4x4",
+      "color": "dark_tan",
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_1x4",
+      "color": "dark_tan",
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "arch_1x3",
+      "color": "warm_tan",
+      "x": 1,
+      "y": 5,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "arch_1x3",
+      "color": "warm_tan",
+      "x": 1,
+      "y": 5,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "arch_1x3",
+      "color": "warm_tan",
+      "x": 0,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "arch_1x3",
+      "color": "warm_tan",
+      "x": 4,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_2x4",
+      "color": "warm_tan",
+      "x": 0,
+      "y": 8,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "plate_2x4",
+      "color": "warm_tan",
+      "x": 0,
+      "y": 8,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "plate_1x4",
+      "color": "dark_tan",
+      "x": 4,
+      "y": 8,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "arch_1x3",
+      "color": "warm_tan",
+      "x": 1,
+      "y": 9,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "arch_1x3",
+      "color": "warm_tan",
+      "x": 0,
+      "y": 9,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x3",
+      "color": "warm_tan",
+      "x": 0,
+      "y": 12,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x2",
+      "color": "warm_tan",
+      "x": 3,
+      "y": 12,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "olive_green",
+      "x": 5,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "olive_green",
+      "x": 5,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_1x2",
+      "color": "dark_tan",
+      "x": 1,
+      "y": 15,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "tile_1x2",
+      "color": "dark_tan",
+      "x": 3,
+      "y": 15,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x1_cheese",
+      "color": "warm_tan",
+      "x": 0,
+      "y": 9,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x1_cheese",
+      "color": "warm_tan",
+      "x": 4,
+      "y": 9,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_1x2",
+      "color": "warm_tan",
+      "x": 2,
+      "y": 9,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 6,
+      "brick": "tile_1x2",
+      "color": "dark_tan",
+      "x": 2,
+      "y": 10,
+      "z": 1,
+      "rot": 90
+    }
+  ]
+}

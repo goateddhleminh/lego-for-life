@@ -1,0 +1,230 @@
+{
+  "id": "bike_kawasaki_h2r",
+  "name": "Kawasaki Ninja H2R",
+  "subtitle": "Technic #42170",
+  "theme": "Supercars",
+  "is_complex": false,
+  "box_color": "#1fa83b",
+  "accent_color": "#222630",
+  "steps": 6,
+  "shop_price": 60,
+  "description": "Supercharged carbon-black and emerald-green hypersport bike built for straight-line speed.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_2x6",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 1,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_1x2",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_1x2",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 1,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x3",
+      "color": "dark_slate",
+      "x": 2,
+      "y": 2,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "metallic_silver",
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x3",
+      "color": "metallic_silver",
+      "x": 1,
+      "y": 4,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 2,
+      "y": 5,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_2x4",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 7,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "slope_curved_1x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 8,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "slope_curved_1x2",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 8,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_grille_1x2",
+      "color": "frog_green",
+      "x": 1,
+      "y": 8,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "blade_horn_1x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 8,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 4,
+      "brick": "blade_horn_1x2",
+      "color": "frog_green",
+      "x": 2,
+      "y": 8,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 4,
+      "brick": "windshield_2x2",
+      "color": "trans_blue",
+      "x": 1,
+      "y": 10,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 1,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_1x4",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 13,
+      "z": 5,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "pure_white",
+      "x": 1,
+      "y": 13,
+      "z": 6,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "lime_green",
+      "x": 0,
+      "y": 14,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "lime_green",
+      "x": 3,
+      "y": 14,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x1_cheese",
+      "color": "lime_green",
+      "x": 1,
+      "y": 9,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x1_cheese",
+      "color": "lime_green",
+      "x": 2,
+      "y": 9,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "tile_1x2",
+      "color": "frog_green",
+      "x": 1,
+      "y": 10,
+      "z": 2,
+      "rot": 90
+    }
+  ]
+}

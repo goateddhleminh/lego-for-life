@@ -1,0 +1,202 @@
+{
+  "id": "icon_tudor_corner",
+  "name": "The Tudor Corner",
+  "subtitle": "Icons #10350",
+  "theme": "Space & Icons",
+  "box_color": "#e8ecf2",
+  "accent_color": "#4a2d18",
+  "steps": 5,
+  "shop_price": 60,
+  "description": "Half-timbered British corner pub and tailor's shop crafted in dark oak beams and crisp white walls.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "light_grey",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "light_grey",
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x3",
+      "color": "pure_white",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x3",
+      "color": "terracotta",
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x3",
+      "color": "pure_white",
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_2x4",
+      "color": "teal_cyan",
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "plate_2x2",
+      "color": "teal_cyan",
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "pure_white",
+      "x": 0,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "terracotta",
+      "x": 2,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x2",
+      "color": "pure_white",
+      "x": 4,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "slope_2x2",
+      "color": "dark_brown",
+      "x": 0,
+      "y": 8,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "terracotta",
+      "x": 2,
+      "y": 8,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x2",
+      "color": "dark_brown",
+      "x": 4,
+      "y": 8,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_1x2",
+      "color": "light_grey",
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "tile_1x2",
+      "color": "light_grey",
+      "x": 3,
+      "y": 1,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "cone_2x2",
+      "color": "dark_brown",
+      "x": 2,
+      "y": 11,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "cone_1x1",
+      "color": "teal_cyan",
+      "x": 2,
+      "y": 15,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "cylinder_1x1",
+      "color": "wood_brown",
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "cylinder_1x1",
+      "color": "penguin_black",
+      "x": 5,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "frog_green",
+      "x": 0,
+      "y": 4,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 5,
+      "y": 4,
+      "z": 3,
+      "rot": 0
+    }
+  ]
+}

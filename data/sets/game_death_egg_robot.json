@@ -1,0 +1,159 @@
+{
+  "id": "game_death_egg_robot",
+  "name": "Sonic Death Egg Robot",
+  "subtitle": "Sonic #76993",
+  "theme": "Gaming",
+  "box_color": "#cc1e2b",
+  "accent_color": "#222630",
+  "steps": 4,
+  "shop_price": 60,
+  "description": "Bulky red, black, and gold battle mech piloted by Dr. Eggman with shoulder armor.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x2",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x2",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "cherry_red",
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "cherry_red",
+      "x": 1,
+      "y": 5,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x2",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 5,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x2",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 5,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 8,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1_snot",
+      "color": "cherry_red",
+      "x": 1,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1_snot",
+      "color": "cherry_red",
+      "x": 2,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x2",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 14,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x2",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 14,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 4,
+      "brick": "cone_1x1",
+      "color": "pure_white",
+      "x": 0,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "cone_1x1",
+      "color": "pure_white",
+      "x": 3,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_round_1x1_eye",
+      "color": "pure_white",
+      "x": 1,
+      "y": 11,
+      "z": 2,
+      "rot": 0,
+      "attach": "front"
+    },
+    {
+      "step": 4,
+      "brick": "tile_round_1x1_eye",
+      "color": "pure_white",
+      "x": 2,
+      "y": 11,
+      "z": 2,
+      "rot": 0,
+      "attach": "front"
+    }
+  ]
+}

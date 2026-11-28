@@ -1,0 +1,122 @@
+{
+  "id": "mc_frog_house",
+  "name": "The Frog House",
+  "subtitle": "Minecraft #21256",
+  "theme": "Minecraft",
+  "is_complex": false,
+  "box_color": "#76cc18",
+  "accent_color": "#1fa83b",
+  "steps": 4,
+  "shop_price": 60,
+  "description": "Playful swamp-biome dwelling sculpted into a cheerful bright green blocky Minecraft frog.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x6",
+      "color": "sky_cyan",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x4",
+      "color": "frog_green",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "arch_1x4",
+      "color": "lime_green",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "frog_green",
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_4x4",
+      "color": "lime_green",
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "frog_green",
+      "x": 1,
+      "y": 5,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x4",
+      "color": "frog_green",
+      "x": 1,
+      "y": 7,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "slope_2x2",
+      "color": "lime_green",
+      "x": 2,
+      "y": 8,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "cylinder_1x1",
+      "color": "frog_green",
+      "x": 5,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "trans_blue",
+      "x": 5,
+      "y": 4,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_grille_1x2",
+      "color": "lime_green",
+      "x": 0,
+      "y": 5,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_2x2",
+      "color": "lime_green",
+      "x": 1,
+      "y": 11,
+      "z": 0,
+      "rot": 0
+    }
+  ]
+}

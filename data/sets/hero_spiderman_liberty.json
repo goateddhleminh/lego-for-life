@@ -1,0 +1,212 @@
+{
+  "id": "hero_spiderman_liberty",
+  "name": "Spider-Man Final Battle",
+  "subtitle": "Marvel #76261",
+  "theme": "Castles & Fantasy",
+  "is_complex": false,
+  "box_color": "#6d947a",
+  "accent_color": "#c9b07e",
+  "steps": 5,
+  "shop_price": 60,
+  "description": "Sand-green Statue of Liberty head and scaffolding battleground from Spider-Man: No Way Home.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x6",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x4",
+      "color": "sand_green",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "arch_1x4",
+      "color": "warm_tan",
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x3",
+      "color": "sand_green",
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_4x6",
+      "color": "fox_orange",
+      "x": 0,
+      "y": 7,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x3",
+      "color": "warm_tan",
+      "x": 1,
+      "y": 8,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x3",
+      "color": "sand_green",
+      "x": 3,
+      "y": 8,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "tile_grille_1x2",
+      "color": "trans_blue",
+      "x": 0,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "tile_grille_1x2",
+      "color": "trans_blue",
+      "x": 5,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_4x4",
+      "color": "sand_green",
+      "x": 1,
+      "y": 11,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "sand_green",
+      "x": 2,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "warm_tan",
+      "x": 2,
+      "y": 15,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "slope_2x2",
+      "color": "sand_green",
+      "x": 1,
+      "y": 18,
+      "z": 0,
+      "rot": 270
+    },
+    {
+      "step": 3,
+      "brick": "slope_2x2",
+      "color": "sand_green",
+      "x": 3,
+      "y": 18,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "cylinder_1x1",
+      "color": "wood_brown",
+      "x": 0,
+      "y": 9,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 5,
+      "y": 9,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "frog_green",
+      "x": 0,
+      "y": 12,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "cone_2x2",
+      "color": "sand_green",
+      "x": 2,
+      "y": 21,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "cone_1x1",
+      "color": "fox_orange",
+      "x": 2,
+      "y": 25,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_1x2",
+      "color": "fox_orange",
+      "x": 2,
+      "y": 12,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "slope_1x1_cheese",
+      "color": "fox_orange",
+      "x": 1,
+      "y": 12,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "slope_1x1_cheese",
+      "color": "fox_orange",
+      "x": 4,
+      "y": 12,
+      "z": 3,
+      "rot": 0
+    }
+  ]
+}

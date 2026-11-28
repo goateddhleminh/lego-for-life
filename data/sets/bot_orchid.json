@@ -1,0 +1,220 @@
+{
+  "id": "bot_orchid",
+  "name": "Orchid",
+  "subtitle": "Botanicals #10311",
+  "theme": "Botanicals & Art",
+  "box_color": "#e8ecf2",
+  "accent_color": "#a8206b",
+  "steps": 5,
+  "shop_price": 60,
+  "description": "Fluted blue-slate ceramic planter supporting tall emerald stems and white-and-magenta orchid blooms.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "navy_blue",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "navy_blue",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "slope_1x2",
+      "color": "navy_blue",
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "rot": 270
+    },
+    {
+      "step": 1,
+      "brick": "slope_1x2",
+      "color": "navy_blue",
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "dark_brown",
+      "x": 0,
+      "y": 7,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "stem_green",
+      "x": 1,
+      "y": 8,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "stem_green",
+      "x": 2,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "stem_green",
+      "x": 1,
+      "y": 11,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "stem_green",
+      "x": 2,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_4x4",
+      "color": "pure_white",
+      "x": 0,
+      "y": 14,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_2x2",
+      "color": "magenta",
+      "x": 1,
+      "y": 15,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_round_1x1",
+      "color": "blossom_pink",
+      "x": 0,
+      "y": 15,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_round_1x1",
+      "color": "blossom_pink",
+      "x": 3,
+      "y": 15,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x1_cheese",
+      "color": "lime_green",
+      "x": 0,
+      "y": 15,
+      "z": 2,
+      "rot": 270
+    },
+    {
+      "step": 4,
+      "brick": "slope_1x1_cheese",
+      "color": "lime_green",
+      "x": 3,
+      "y": 15,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "dish_2x2",
+      "color": "pure_white",
+      "x": 0,
+      "y": 16,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "dish_2x2",
+      "color": "magenta",
+      "x": 2,
+      "y": 16,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 17,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 17,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "pure_white",
+      "x": 1,
+      "y": 15,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "cylinder_1x1",
+      "color": "stem_green",
+      "x": 2,
+      "y": 16,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "dish_2x2",
+      "color": "blossom_pink",
+      "x": 1,
+      "y": 19,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "magenta",
+      "x": 2,
+      "y": 20,
+      "z": 0,
+      "rot": 0
+    }
+  ]
+}

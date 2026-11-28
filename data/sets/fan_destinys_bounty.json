@@ -1,0 +1,220 @@
+{
+  "id": "fan_destinys_bounty",
+  "name": "Destiny's Bounty",
+  "subtitle": "Ninjago #70738",
+  "theme": "Castles & Fantasy",
+  "box_color": "#88141e",
+  "accent_color": "#c99422",
+  "steps": 5,
+  "shop_price": 60,
+  "description": "Flying crimson-and-gold ninja junk ship rigged with twin white sails and golden dragon figurehead.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "dark_red",
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "dark_red",
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x4",
+      "color": "dark_red",
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x3",
+      "color": "dark_red",
+      "x": 1,
+      "y": 1,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "slope_inv_1x2",
+      "color": "pearl_gold",
+      "x": 1,
+      "y": 1,
+      "z": 7,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "slope_inv_1x2",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 1,
+      "z": 7,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_2x4",
+      "color": "wood_brown",
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "wood_brown",
+      "x": 1,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_1x2",
+      "color": "pearl_gold",
+      "x": 1,
+      "y": 8,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "dark_brown",
+      "x": 2,
+      "y": 4,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "cylinder_1x1",
+      "color": "dark_brown",
+      "x": 1,
+      "y": 5,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x3",
+      "color": "pure_white",
+      "x": 1,
+      "y": 7,
+      "z": 5,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x3",
+      "color": "pure_white",
+      "x": 0,
+      "y": 8,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "plate_1x4",
+      "color": "pearl_gold",
+      "x": 0,
+      "y": 10,
+      "z": 5,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "plate_1x4",
+      "color": "dark_red",
+      "x": 0,
+      "y": 11,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 4,
+      "z": 7,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 4,
+      "z": 7,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "cone_1x1",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 11,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "cone_1x1",
+      "color": "pearl_gold",
+      "x": 1,
+      "y": 12,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 1,
+      "y": 8,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 2,
+      "y": 8,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "slope_1x1_cheese",
+      "color": "dark_red",
+      "x": 1,
+      "y": 9,
+      "z": 0,
+      "rot": 180
+    },
+    {
+      "step": 5,
+      "brick": "slope_1x1_cheese",
+      "color": "dark_red",
+      "x": 2,
+      "y": 9,
+      "z": 0,
+      "rot": 180
+    }
+  ]
+}

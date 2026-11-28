@@ -1,0 +1,130 @@
+{
+  "id": "game_sonic_green_hill",
+  "name": "Sonic Green Hill Zone",
+  "subtitle": "Ideas #21331",
+  "theme": "Gaming",
+  "box_color": "#1fa83b",
+  "accent_color": "#e8b614",
+  "steps": 4,
+  "shop_price": 60,
+  "description": "Classic checkered brown cliffside topped with emerald turf, palm tree, and golden speed loop.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "wood_brown",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "dark_brown",
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "wood_brown",
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "warm_tan",
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "wood_brown",
+      "x": 4,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_4x4",
+      "color": "frog_green",
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_2x4",
+      "color": "frog_green",
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "arch_1x3",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 5,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "cylinder_1x1",
+      "color": "wood_brown",
+      "x": 0,
+      "y": 5,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "cylinder_1x1",
+      "color": "wood_brown",
+      "x": 0,
+      "y": 8,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_2x2",
+      "color": "lime_green",
+      "x": 0,
+      "y": 11,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "bugatti_azure",
+      "x": 3,
+      "y": 5,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 5,
+      "y": 5,
+      "z": 2,
+      "rot": 0
+    }
+  ]
+}

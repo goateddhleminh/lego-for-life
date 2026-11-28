@@ -1,0 +1,158 @@
+{
+  "id": "pir_lagoon_lockup",
+  "name": "Lagoon Lock-Up",
+  "subtitle": "Pirates #6267",
+  "theme": "Pirates & Adventure",
+  "is_complex": false,
+  "box_color": "#e8ecf2",
+  "accent_color": "#b85030",
+  "steps": 4,
+  "shop_price": 60,
+  "description": "Coastal harbor garrison outpost with arched stone prison tower and wooden pier.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x6",
+      "color": "sky_cyan",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x4",
+      "color": "pure_white",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "arch_1x4",
+      "color": "light_grey",
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x3",
+      "color": "pure_white",
+      "x": 4,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_4x6",
+      "color": "royal_blue",
+      "x": 0,
+      "y": 7,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x3",
+      "color": "light_grey",
+      "x": 1,
+      "y": 8,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x3",
+      "color": "pure_white",
+      "x": 3,
+      "y": 8,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "tile_grille_1x2",
+      "color": "trans_blue",
+      "x": 0,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "tile_grille_1x2",
+      "color": "trans_blue",
+      "x": 5,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_4x4",
+      "color": "terracotta",
+      "x": 1,
+      "y": 11,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "pure_white",
+      "x": 2,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "light_grey",
+      "x": 2,
+      "y": 15,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "slope_2x2",
+      "color": "terracotta",
+      "x": 1,
+      "y": 18,
+      "z": 0,
+      "rot": 270
+    },
+    {
+      "step": 4,
+      "brick": "slope_2x2",
+      "color": "terracotta",
+      "x": 3,
+      "y": 18,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "cone_2x2",
+      "color": "terracotta",
+      "x": 2,
+      "y": 21,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "cone_1x1",
+      "color": "royal_blue",
+      "x": 2,
+      "y": 25,
+      "z": 1,
+      "rot": 0
+    }
+  ]
+}

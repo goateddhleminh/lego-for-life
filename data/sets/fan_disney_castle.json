@@ -1,0 +1,337 @@
+{
+  "id": "fan_disney_castle",
+  "name": "The Disney Castle",
+  "subtitle": "Disney #43222",
+  "theme": "Castles & Fantasy",
+  "box_color": "#e8ecf2",
+  "accent_color": "#1f57d1",
+  "steps": 9,
+  "shop_price": 275,
+  "description": "Fairytale white stone palace soaring into royal blue spires tipped with shimmering gold.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "light_grey",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "light_grey",
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "pure_white",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "pure_white",
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "pure_white",
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "arch_1x3",
+      "color": "pure_white",
+      "x": 2,
+      "y": 4,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "plate_2x4",
+      "color": "pearl_gold",
+      "x": 1,
+      "y": 7,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "pure_white",
+      "x": 2,
+      "y": 8,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "pure_white",
+      "x": 0,
+      "y": 8,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "pure_white",
+      "x": 4,
+      "y": 8,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "cone_2x2",
+      "color": "royal_blue",
+      "x": 0,
+      "y": 11,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "cone_2x2",
+      "color": "royal_blue",
+      "x": 4,
+      "y": 11,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_2x2",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 11,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_2x2",
+      "color": "pure_white",
+      "x": 2,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "cone_2x2",
+      "color": "royal_blue",
+      "x": 2,
+      "y": 15,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 19,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "pure_white",
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "pure_white",
+      "x": 5,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_1x2",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x2",
+      "color": "pure_white",
+      "x": 0,
+      "y": 4,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "brick_1x2",
+      "color": "pure_white",
+      "x": 5,
+      "y": 4,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "cone_1x1",
+      "color": "royal_blue",
+      "x": 0,
+      "y": 7,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "cone_1x1",
+      "color": "royal_blue",
+      "x": 5,
+      "y": 7,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 4,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "slope_1x1_cheese",
+      "color": "pure_white",
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "slope_1x1_cheese",
+      "color": "pure_white",
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_1x2",
+      "color": "pearl_gold",
+      "x": 0,
+      "y": 10,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_1x2",
+      "color": "pearl_gold",
+      "x": 5,
+      "y": 10,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 0,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 5,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "brick_1x2",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 2,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 9,
+      "brick": "slope_1x1_cheese",
+      "color": "royal_blue",
+      "x": 2,
+      "y": 5,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "slope_1x1_cheese",
+      "color": "royal_blue",
+      "x": 3,
+      "y": 5,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 15,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 4,
+      "y": 15,
+      "z": 0,
+      "rot": 0
+    }
+  ]
+}

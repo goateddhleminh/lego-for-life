@@ -1,0 +1,364 @@
+{
+  "id": "batmobile_1989",
+  "name": "1989 Batmobile",
+  "subtitle": "DC Collector #76139",
+  "theme": "Supercars",
+  "box_color": "#222630",
+  "accent_color": "#e8b614",
+  "steps": 8,
+  "shop_price": 520,
+  "description": "Sleek Jet Black Gotham machine with long sculpted hood, bat-fin rear profile, and golden accent emblem.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 0,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 0,
+      "z": 6,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 0,
+      "z": 6,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_1x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "plate_2x4",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_2x4",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 1,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_1x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 2,
+      "z": 8,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 2,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 2,
+      "z": 5,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "plate_1x2",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_1x2",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x2",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x2",
+      "color": "dark_slate",
+      "x": 3,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "slope_curved_1x2",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 3,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 4,
+      "brick": "slope_curved_1x2",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 3,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 4,
+      "brick": "slope_curved_1x2",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 3,
+      "z": 6,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "slope_curved_1x2",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 3,
+      "z": 6,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "slope_curved_1x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 2,
+      "z": 6,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "slope_curved_1x2",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 2,
+      "z": 6,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 3,
+      "z": 8,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 3,
+      "z": 8,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x2",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x2",
+      "color": "dark_slate",
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 6,
+      "brick": "windshield_2x2",
+      "color": "trans_blue",
+      "x": 1,
+      "y": 5,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "tile_2x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 8,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "tile_1x2",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 4,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "tile_1x2",
+      "color": "crown_yellow",
+      "x": 3,
+      "y": 4,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_1x1",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 5,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_1x1",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 5,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_1x4",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 6,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 8,
+      "brick": "slope_1x1_cheese",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 0,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "slope_1x1_cheese",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 0,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 5,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 3,
+      "y": 5,
+      "z": 4,
+      "rot": 0
+    }
+  ]
+}

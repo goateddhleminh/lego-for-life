@@ -1,0 +1,221 @@
+{
+  "id": "mc_ender_dragon_ship",
+  "name": "The Ender Dragon & End Ship",
+  "subtitle": "Minecraft #21264",
+  "theme": "Minecraft",
+  "is_complex": false,
+  "box_color": "#6d2eb8",
+  "accent_color": "#222630",
+  "steps": 5,
+  "shop_price": 60,
+  "description": "Floating purpur-block End Ship flanked by the wide-winged obsidian Ender Dragon.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x6",
+      "color": "warm_tan",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x6",
+      "color": "royal_purple",
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x4",
+      "color": "lavender",
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x4",
+      "color": "lavender",
+      "x": 1,
+      "y": 2,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "slope_inv_1x2",
+      "color": "royal_purple",
+      "x": 0,
+      "y": 5,
+      "z": 1,
+      "rot": 270
+    },
+    {
+      "step": 2,
+      "brick": "slope_inv_1x2",
+      "color": "royal_purple",
+      "x": 4,
+      "y": 5,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 5,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "wing_wedge_2x3",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 8,
+      "z": 1,
+      "rot": 270
+    },
+    {
+      "step": 2,
+      "brick": "wing_wedge_2x3",
+      "color": "penguin_black",
+      "x": 4,
+      "y": 8,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "plate_round_1x1",
+      "color": "magenta",
+      "x": 3,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_round_1x1",
+      "color": "magenta",
+      "x": 2,
+      "y": 9,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "cone_1x1",
+      "color": "magenta",
+      "x": 5,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x2",
+      "color": "royal_purple",
+      "x": 0,
+      "y": 9,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x2",
+      "color": "penguin_black",
+      "x": 4,
+      "y": 9,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "slope_1x1_cheese",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 12,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "slope_1x1_cheese",
+      "color": "royal_purple",
+      "x": 4,
+      "y": 12,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 0,
+      "y": 12,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 4,
+      "y": 12,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_2x4",
+      "color": "warm_tan",
+      "x": 1,
+      "y": 13,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "brick_2x2",
+      "color": "royal_purple",
+      "x": 2,
+      "y": 14,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "cone_1x1",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 17,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "cone_1x1",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 17,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_1x2",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 17,
+      "z": 2,
+      "rot": 90
+    }
+  ]
+}

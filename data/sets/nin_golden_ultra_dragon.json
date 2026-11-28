@@ -1,0 +1,376 @@
+{
+  "id": "nin_golden_ultra_dragon",
+  "name": "Lloyd's Golden Ultra Dragon",
+  "subtitle": "Ninjago #71774",
+  "theme": "Ninjago",
+  "is_complex": false,
+  "box_color": "#c99422",
+  "accent_color": "#1fa83b",
+  "steps": 9,
+  "shop_price": 520,
+  "description": "Radiant metallic gold ninja dragon paired with emerald accents and sweeping golden blade wings.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x6",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "crown_yellow",
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 1,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "crown_yellow",
+      "x": 4,
+      "y": 1,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_2x6",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x4",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 2,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "slope_1x2",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "rot": 180
+    },
+    {
+      "step": 2,
+      "brick": "slope_1x2",
+      "color": "crown_yellow",
+      "x": 3,
+      "y": 2,
+      "z": 0,
+      "rot": 180
+    },
+    {
+      "step": 3,
+      "brick": "blade_horn_1x2",
+      "color": "frog_green",
+      "x": 2,
+      "y": 5,
+      "z": 0,
+      "rot": 180
+    },
+    {
+      "step": 3,
+      "brick": "blade_horn_1x2",
+      "color": "frog_green",
+      "x": 3,
+      "y": 5,
+      "z": 0,
+      "rot": 180
+    },
+    {
+      "step": 3,
+      "brick": "wing_wedge_2x3",
+      "color": "crown_yellow",
+      "x": 4,
+      "y": 4,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "wing_wedge_2x3",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 5,
+      "z": 2,
+      "rot": 270
+    },
+    {
+      "step": 3,
+      "brick": "plate_1x4",
+      "color": "frog_green",
+      "x": 5,
+      "y": 5,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_1x4",
+      "color": "frog_green",
+      "x": 0,
+      "y": 6,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "blade_horn_1x2",
+      "color": "frog_green",
+      "x": 4,
+      "y": 6,
+      "z": 4,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "blade_horn_1x2",
+      "color": "frog_green",
+      "x": 0,
+      "y": 7,
+      "z": 4,
+      "rot": 270
+    },
+    {
+      "step": 4,
+      "brick": "brick_2x2",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 5,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_grille_1x2",
+      "color": "frog_green",
+      "x": 2,
+      "y": 6,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "slope_2x3",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 8,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1_snot",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 11,
+      "z": 6,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1_snot",
+      "color": "crown_yellow",
+      "x": 3,
+      "y": 11,
+      "z": 6,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "blade_horn_1x2",
+      "color": "frog_green",
+      "x": 2,
+      "y": 14,
+      "z": 5,
+      "rot": 180
+    },
+    {
+      "step": 6,
+      "brick": "blade_horn_1x2",
+      "color": "frog_green",
+      "x": 3,
+      "y": 14,
+      "z": 5,
+      "rot": 180
+    },
+    {
+      "step": 6,
+      "brick": "tile_round_1x1_eye",
+      "color": "pure_white",
+      "x": 2,
+      "y": 11,
+      "z": 6,
+      "rot": 0,
+      "attach": "front"
+    },
+    {
+      "step": 6,
+      "brick": "tile_round_1x1_eye",
+      "color": "pure_white",
+      "x": 3,
+      "y": 11,
+      "z": 6,
+      "rot": 0,
+      "attach": "front"
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "frog_green",
+      "x": 2,
+      "y": 11,
+      "z": 7,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_round_1x1",
+      "color": "frog_green",
+      "x": 3,
+      "y": 11,
+      "z": 7,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "slope_1x1_cheese",
+      "color": "frog_green",
+      "x": 3,
+      "y": 5,
+      "z": 2,
+      "rot": 180
+    },
+    {
+      "step": 7,
+      "brick": "slope_1x1_cheese",
+      "color": "frog_green",
+      "x": 2,
+      "y": 6,
+      "z": 2,
+      "rot": 180
+    },
+    {
+      "step": 7,
+      "brick": "wing_wedge_2x3",
+      "color": "pearl_gold",
+      "x": 4,
+      "y": 8,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 7,
+      "brick": "wing_wedge_2x3",
+      "color": "pearl_gold",
+      "x": 0,
+      "y": 9,
+      "z": 3,
+      "rot": 270
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 5,
+      "y": 9,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 10,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "tile_grille_1x2",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 8,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 8,
+      "brick": "brick_1x2",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 10,
+      "z": 4,
+      "rot": 90
+    },
+    {
+      "step": 9,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 2,
+      "y": 13,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 3,
+      "y": 13,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "blade_horn_1x2",
+      "color": "pearl_gold",
+      "x": 1,
+      "y": 16,
+      "z": 5,
+      "rot": 270
+    },
+    {
+      "step": 9,
+      "brick": "blade_horn_1x2",
+      "color": "pearl_gold",
+      "x": 3,
+      "y": 16,
+      "z": 5,
+      "rot": 90
+    }
+  ]
+}

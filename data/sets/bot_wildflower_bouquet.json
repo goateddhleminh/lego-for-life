@@ -1,0 +1,220 @@
+{
+  "id": "bot_wildflower_bouquet",
+  "name": "Wildflower Bouquet",
+  "subtitle": "Botanicals #10313",
+  "theme": "Botanicals & Art",
+  "box_color": "#1b7ee0",
+  "accent_color": "#e06d14",
+  "steps": 5,
+  "shop_price": 60,
+  "description": "Meadow-inspired display bursting with cornflower blue, warm amber poppies, and magenta lupins.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "warm_tan",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "warm_tan",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "slope_1x2",
+      "color": "warm_tan",
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "rot": 270
+    },
+    {
+      "step": 1,
+      "brick": "slope_1x2",
+      "color": "warm_tan",
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "dark_brown",
+      "x": 0,
+      "y": 7,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "frog_green",
+      "x": 1,
+      "y": 8,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "frog_green",
+      "x": 2,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "frog_green",
+      "x": 1,
+      "y": 11,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "frog_green",
+      "x": 2,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_4x4",
+      "color": "bugatti_azure",
+      "x": 0,
+      "y": 14,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_2x2",
+      "color": "fox_orange",
+      "x": 1,
+      "y": 15,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_round_1x1",
+      "color": "magenta",
+      "x": 0,
+      "y": 15,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_round_1x1",
+      "color": "magenta",
+      "x": 3,
+      "y": 15,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x1_cheese",
+      "color": "lime_green",
+      "x": 0,
+      "y": 15,
+      "z": 2,
+      "rot": 270
+    },
+    {
+      "step": 4,
+      "brick": "slope_1x1_cheese",
+      "color": "lime_green",
+      "x": 3,
+      "y": 15,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "dish_2x2",
+      "color": "bugatti_azure",
+      "x": 0,
+      "y": 16,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "dish_2x2",
+      "color": "fox_orange",
+      "x": 2,
+      "y": 16,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 17,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 17,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "bugatti_azure",
+      "x": 1,
+      "y": 15,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "cylinder_1x1",
+      "color": "frog_green",
+      "x": 2,
+      "y": 16,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "dish_2x2",
+      "color": "magenta",
+      "x": 1,
+      "y": 19,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "fox_orange",
+      "x": 2,
+      "y": 20,
+      "z": 0,
+      "rot": 0
+    }
+  ]
+}

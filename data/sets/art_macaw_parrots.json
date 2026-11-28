@@ -1,0 +1,184 @@
+{
+  "id": "art_macaw_parrots",
+  "name": "Macaw Parrots",
+  "subtitle": "Art #31211",
+  "theme": "Botanicals & Art",
+  "box_color": "#e8b614",
+  "accent_color": "#df84ad",
+  "steps": 4,
+  "shop_price": 60,
+  "description": "Vivid yellow and blossom-pink tropical macaws perched amidst lush rainforest leaves.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "dark_brown",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "dark_brown",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "slope_1x2",
+      "color": "dark_brown",
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "rot": 270
+    },
+    {
+      "step": 1,
+      "brick": "slope_1x2",
+      "color": "dark_brown",
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "dark_brown",
+      "x": 0,
+      "y": 7,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "wood_brown",
+      "x": 1,
+      "y": 8,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "wood_brown",
+      "x": 2,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "wood_brown",
+      "x": 1,
+      "y": 11,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "wood_brown",
+      "x": 2,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_4x4",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 14,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_2x2",
+      "color": "blossom_pink",
+      "x": 1,
+      "y": 15,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_round_1x1",
+      "color": "sky_cyan",
+      "x": 0,
+      "y": 15,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_round_1x1",
+      "color": "sky_cyan",
+      "x": 3,
+      "y": 15,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x1_cheese",
+      "color": "lime_green",
+      "x": 0,
+      "y": 15,
+      "z": 2,
+      "rot": 270
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x1_cheese",
+      "color": "lime_green",
+      "x": 3,
+      "y": 15,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "dish_2x2",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 16,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "dish_2x2",
+      "color": "blossom_pink",
+      "x": 2,
+      "y": 16,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 17,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 17,
+      "z": 2,
+      "rot": 0
+    }
+  ]
+}

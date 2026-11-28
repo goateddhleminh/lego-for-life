@@ -1,0 +1,123 @@
+{
+  "id": "sw_grogu",
+  "name": "Grogu Hover Pram",
+  "subtitle": "Star Wars #75318",
+  "theme": "Star Wars",
+  "box_color": "#6d947a",
+  "accent_color": "#c9b07e",
+  "steps": 4,
+  "shop_price": 60,
+  "description": "Wide-eared sand-green Foundling tucked inside a tan coat with glossy round eyes.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "warm_tan",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "warm_tan",
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_2x2",
+      "color": "dark_tan",
+      "x": 1,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1_snot",
+      "color": "sand_green",
+      "x": 1,
+      "y": 8,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1_snot",
+      "color": "sand_green",
+      "x": 2,
+      "y": 8,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_1x4",
+      "color": "sand_green",
+      "x": 0,
+      "y": 11,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x1_cheese",
+      "color": "blossom_pink",
+      "x": 0,
+      "y": 12,
+      "z": 1,
+      "rot": 270
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x1_cheese",
+      "color": "blossom_pink",
+      "x": 3,
+      "y": 12,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "tile_2x2",
+      "color": "sand_green",
+      "x": 1,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_round_1x1_eye",
+      "color": "pure_white",
+      "x": 1,
+      "y": 8,
+      "z": 1,
+      "rot": 0,
+      "attach": "front"
+    },
+    {
+      "step": 4,
+      "brick": "tile_round_1x1_eye",
+      "color": "pure_white",
+      "x": 2,
+      "y": 8,
+      "z": 1,
+      "rot": 0,
+      "attach": "front"
+    }
+  ]
+}

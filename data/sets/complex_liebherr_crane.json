@@ -1,0 +1,725 @@
+{
+  "id": "complex_liebherr_crane",
+  "name": "Liebherr Crawler Crane LR 13000",
+  "subtitle": "Technic #42146 \u00b7 Master",
+  "theme": "Master Complex",
+  "is_complex": true,
+  "box_color": "#e8b614",
+  "accent_color": "#222630",
+  "steps": 15,
+  "shop_price": 1800,
+  "description": "Colossal yellow lattice-boom crawler crane riding heavy treads with counterweight deck and hoisting jib.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x6",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "plate_4x6",
+      "color": "dark_slate",
+      "x": 6,
+      "y": 0,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 4,
+      "y": 1,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 6,
+      "y": 1,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 6,
+      "y": 1,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 8,
+      "y": 1,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 8,
+      "y": 1,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 10,
+      "y": 1,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 10,
+      "y": 1,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "plate_4x6",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 4,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "plate_2x6",
+      "color": "dark_slate",
+      "x": 6,
+      "y": 5,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_4x4",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_2x4",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 6,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "brick_2x4",
+      "color": "crown_yellow",
+      "x": 5,
+      "y": 6,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "brick_2x4",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 9,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "windshield_2x2",
+      "color": "trans_blue",
+      "x": 5,
+      "y": 9,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 1,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 2,
+      "y": 6,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 3,
+      "y": 6,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 4,
+      "y": 6,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_grille_1x2",
+      "color": "metallic_silver",
+      "x": 1,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_grille_1x2",
+      "color": "metallic_silver",
+      "x": 2,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "tile_grille_1x2",
+      "color": "metallic_silver",
+      "x": 3,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "tile_grille_1x2",
+      "color": "metallic_silver",
+      "x": 4,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "brick_1x2",
+      "color": "crown_yellow",
+      "x": 5,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "brick_1x2",
+      "color": "crown_yellow",
+      "x": 6,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_1x2",
+      "color": "dark_slate",
+      "x": 5,
+      "y": 15,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_1x2",
+      "color": "dark_slate",
+      "x": 6,
+      "y": 15,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "brick_1x2",
+      "color": "crown_yellow",
+      "x": 7,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "brick_1x2",
+      "color": "crown_yellow",
+      "x": 8,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_1x2",
+      "color": "dark_slate",
+      "x": 7,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_1x2",
+      "color": "dark_slate",
+      "x": 8,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "tile_grille_1x2",
+      "color": "crown_yellow",
+      "x": 5,
+      "y": 16,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "tile_grille_1x2",
+      "color": "crown_yellow",
+      "x": 6,
+      "y": 16,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "brick_1x2",
+      "color": "crown_yellow",
+      "x": 9,
+      "y": 6,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "brick_1x2",
+      "color": "crown_yellow",
+      "x": 10,
+      "y": 6,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_1x2",
+      "color": "dark_slate",
+      "x": 9,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_1x2",
+      "color": "dark_slate",
+      "x": 10,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "tile_grille_1x2",
+      "color": "crown_yellow",
+      "x": 7,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "tile_grille_1x2",
+      "color": "crown_yellow",
+      "x": 8,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "tile_grille_1x2",
+      "color": "crown_yellow",
+      "x": 9,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "tile_grille_1x2",
+      "color": "crown_yellow",
+      "x": 10,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "blade_horn_1x2",
+      "color": "metallic_silver",
+      "x": 10,
+      "y": 4,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 10,
+      "brick": "blade_horn_1x2",
+      "color": "metallic_silver",
+      "x": 10,
+      "y": 4,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 10,
+      "brick": "dish_2x2",
+      "color": "dark_slate",
+      "x": 10,
+      "y": 11,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 10,
+      "brick": "brick_1x2",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 10,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 10,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 4,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 11,
+      "brick": "brick_1x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 11,
+      "brick": "brick_1x2",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 11,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 1,
+      "y": 16,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 11,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 16,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 11,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 2,
+      "y": 16,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 12,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 16,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 12,
+      "brick": "tile_1x2",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 5,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 12,
+      "brick": "tile_1x2",
+      "color": "dark_slate",
+      "x": 10,
+      "y": 12,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 12,
+      "brick": "tile_1x2",
+      "color": "dark_slate",
+      "x": 4,
+      "y": 13,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 12,
+      "brick": "tile_1x2",
+      "color": "dark_slate",
+      "x": 8,
+      "y": 14,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 12,
+      "brick": "cone_1x1",
+      "color": "trans_orange",
+      "x": 5,
+      "y": 17,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 13,
+      "brick": "cone_1x1",
+      "color": "trans_orange",
+      "x": 6,
+      "y": 17,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 13,
+      "brick": "tile_1x2",
+      "color": "dark_slate",
+      "x": 2,
+      "y": 17,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 13,
+      "brick": "tile_1x2",
+      "color": "dark_slate",
+      "x": 6,
+      "y": 20,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 13,
+      "brick": "slope_1x1_cheese",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 13,
+      "brick": "slope_1x1_cheese",
+      "color": "dark_slate",
+      "x": 8,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 14,
+      "brick": "slope_1x1_cheese",
+      "color": "dark_slate",
+      "x": 6,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 14,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 6,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 14,
+      "brick": "slope_1x1_cheese",
+      "color": "dark_slate",
+      "x": 10,
+      "y": 6,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 14,
+      "brick": "slope_1x1_cheese",
+      "color": "dark_slate",
+      "x": 2,
+      "y": 7,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 14,
+      "brick": "slope_1x1_cheese",
+      "color": "dark_slate",
+      "x": 4,
+      "y": 7,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 15,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 10,
+      "y": 13,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 15,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 4,
+      "y": 14,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 15,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 8,
+      "y": 15,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 15,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 18,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 15,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 6,
+      "y": 21,
+      "z": 3,
+      "rot": 0
+    }
+  ]
+}

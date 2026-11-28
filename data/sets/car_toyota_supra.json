@@ -1,0 +1,257 @@
+{
+  "id": "car_toyota_supra",
+  "name": "Toyota GR Supra",
+  "subtitle": "Speed Champions #76901",
+  "theme": "Supercars",
+  "is_complex": false,
+  "box_color": "#e8b614",
+  "accent_color": "#222630",
+  "steps": 6,
+  "shop_price": 140,
+  "description": "Vibrant yellow Japanese sports coupe featuring sculpted front splitter and sleek fastback roofline.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_2x6",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x2",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 0,
+      "z": 7,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 0,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 0,
+      "z": 6,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "wheel_tire_1x2",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 0,
+      "z": 6,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "tile_grille_1x2",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "plate_2x6",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_2x2",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 1,
+      "z": 7,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "tile_grille_1x2",
+      "color": "metallic_silver",
+      "x": 1,
+      "y": 2,
+      "z": 8,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x3",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 2,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x2",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 0,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x2",
+      "color": "crown_yellow",
+      "x": 3,
+      "y": 0,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "slope_curved_1x2",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 3,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 4,
+      "brick": "slope_curved_1x2",
+      "color": "crown_yellow",
+      "x": 3,
+      "y": 3,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 4,
+      "brick": "slope_curved_1x2",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 3,
+      "z": 6,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "slope_curved_1x2",
+      "color": "crown_yellow",
+      "x": 3,
+      "y": 3,
+      "z": 6,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "slope_2x3",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 2,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 3,
+      "z": 8,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 3,
+      "z": 8,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_grille_1x2",
+      "color": "cherry_red",
+      "x": 1,
+      "y": 5,
+      "z": 6,
+      "rot": 90
+    },
+    {
+      "step": 6,
+      "brick": "windshield_2x2",
+      "color": "trans_blue",
+      "x": 1,
+      "y": 5,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "tile_2x2",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 5,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 6,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x2",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 6,
+      "z": 1,
+      "rot": 180
+    }
+  ]
+}

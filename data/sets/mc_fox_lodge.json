@@ -1,0 +1,175 @@
+{
+  "id": "mc_fox_lodge",
+  "name": "The Fox Lodge",
+  "subtitle": "Minecraft #21178",
+  "theme": "Minecraft",
+  "box_color": "#e06d14",
+  "accent_color": "#e8ecf2",
+  "steps": 4,
+  "shop_price": 60,
+  "description": "Snug orange woodland fox cottage nestled in a snowy taiga biome with white trim.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "pure_white",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "pure_white",
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x2",
+      "color": "wood_brown",
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_1x2",
+      "color": "wood_brown",
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "fox_orange",
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x4",
+      "color": "fox_orange",
+      "x": 0,
+      "y": 2,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "arch_1x3",
+      "color": "fox_orange",
+      "x": 2,
+      "y": 4,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "fox_orange",
+      "x": 0,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "wood_brown",
+      "x": 2,
+      "y": 7,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x2",
+      "color": "fox_orange",
+      "x": 4,
+      "y": 7,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_4x4",
+      "color": "wood_brown",
+      "x": 0,
+      "y": 10,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_2x2",
+      "color": "wood_brown",
+      "x": 4,
+      "y": 10,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "fox_orange",
+      "x": 1,
+      "y": 11,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x2",
+      "color": "wood_brown",
+      "x": 3,
+      "y": 11,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "slope_2x2",
+      "color": "wood_brown",
+      "x": 1,
+      "y": 14,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 5,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 0,
+      "y": 11,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_2x2",
+      "color": "wood_brown",
+      "x": 1,
+      "y": 17,
+      "z": 1,
+      "rot": 0
+    }
+  ]
+}

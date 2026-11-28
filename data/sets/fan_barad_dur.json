@@ -1,0 +1,238 @@
+{
+  "id": "fan_barad_dur",
+  "name": "LOTR Barad-d\u00fbr",
+  "subtitle": "Icons #10333",
+  "theme": "Castles & Fantasy",
+  "box_color": "#222630",
+  "accent_color": "#e86018",
+  "steps": 6,
+  "shop_price": 60,
+  "description": "Menacing obsidian fortress rising over glowing lava fissures to the fiery Eye of Sauron.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x4",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x4",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 0,
+      "y": 4,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 3,
+      "y": 4,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 1,
+      "y": 4,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 2,
+      "y": 4,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "slope_1x1_cheese",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x1_cheese",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x2",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 7,
+      "z": 1,
+      "rot": 270
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x2",
+      "color": "dark_slate",
+      "x": 2,
+      "y": 7,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "plate_2x2",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_2x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 11,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 14,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "plate_1x2",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 14,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "cone_1x1",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "cone_1x1",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_1x2",
+      "color": "trans_orange",
+      "x": 1,
+      "y": 17,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x1_cheese",
+      "color": "trans_orange",
+      "x": 1,
+      "y": 15,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x1_cheese",
+      "color": "trans_orange",
+      "x": 2,
+      "y": 15,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 18,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 2,
+      "y": 18,
+      "z": 1,
+      "rot": 0
+    }
+  ]
+}

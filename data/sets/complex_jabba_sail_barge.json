@@ -1,0 +1,671 @@
+{
+  "id": "complex_jabba_sail_barge",
+  "name": "UCS Jabba's Sail Barge",
+  "subtitle": "Star Wars #75397 \u00b7 Master",
+  "theme": "Master Complex",
+  "is_complex": true,
+  "box_color": "#7c4d28",
+  "accent_color": "#cc1e2b",
+  "steps": 14,
+  "shop_price": 1800,
+  "description": "12-stud-long armored Tatooine luxury barge detailed with slatted hull shutters, deck cannon, and crimson sails.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 0,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "penguin_black",
+      "x": 8,
+      "y": 0,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x2",
+      "color": "dark_slate",
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x2",
+      "color": "dark_slate",
+      "x": 8,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x6",
+      "color": "wood_brown",
+      "x": 0,
+      "y": 4,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x6",
+      "color": "wood_brown",
+      "x": 6,
+      "y": 4,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "plate_4x6",
+      "color": "wood_brown",
+      "x": 2,
+      "y": 5,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "wood_brown",
+      "x": 9,
+      "y": 5,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x4",
+      "color": "wood_brown",
+      "x": 1,
+      "y": 6,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x4",
+      "color": "wood_brown",
+      "x": 5,
+      "y": 6,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "slope_2x3",
+      "color": "dark_brown",
+      "x": 9,
+      "y": 8,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "slope_2x3",
+      "color": "dark_brown",
+      "x": 0,
+      "y": 9,
+      "z": 2,
+      "rot": 270
+    },
+    {
+      "step": 3,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 1,
+      "y": 0,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 8,
+      "y": 1,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 2,
+      "y": 6,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 3,
+      "y": 6,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 4,
+      "y": 6,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 5,
+      "y": 6,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 6,
+      "y": 6,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 7,
+      "y": 6,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 3,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 4,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 5,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 6,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 7,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 8,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 1,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "tile_grille_1x2",
+      "color": "dark_brown",
+      "x": 2,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_2x4",
+      "color": "dark_brown",
+      "x": 7,
+      "y": 11,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 6,
+      "brick": "plate_2x6",
+      "color": "dark_brown",
+      "x": 1,
+      "y": 13,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 6,
+      "brick": "cylinder_1x1",
+      "color": "dark_slate",
+      "x": 7,
+      "y": 12,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "cylinder_1x1",
+      "color": "dark_slate",
+      "x": 3,
+      "y": 14,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "brick_1x4",
+      "color": "cherry_red",
+      "x": 7,
+      "y": 15,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "brick_1x4",
+      "color": "cherry_red",
+      "x": 3,
+      "y": 17,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_1x4",
+      "color": "dark_red",
+      "x": 7,
+      "y": 18,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_1x4",
+      "color": "dark_red",
+      "x": 3,
+      "y": 20,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "brick_1x4",
+      "color": "cherry_red",
+      "x": 7,
+      "y": 19,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "brick_1x4",
+      "color": "cherry_red",
+      "x": 3,
+      "y": 21,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 8,
+      "y": 12,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "dark_tan",
+      "x": 8,
+      "y": 12,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 9,
+      "y": 12,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "dark_tan",
+      "x": 9,
+      "y": 12,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 1,
+      "y": 14,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "plate_round_1x1",
+      "color": "dark_tan",
+      "x": 1,
+      "y": 14,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 14,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "plate_round_1x1",
+      "color": "dark_tan",
+      "x": 2,
+      "y": 14,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 4,
+      "y": 14,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 10,
+      "brick": "plate_round_1x1",
+      "color": "dark_tan",
+      "x": 4,
+      "y": 14,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 10,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 5,
+      "y": 14,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 10,
+      "brick": "plate_round_1x1",
+      "color": "dark_tan",
+      "x": 5,
+      "y": 14,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 10,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 6,
+      "y": 14,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 10,
+      "brick": "plate_round_1x1",
+      "color": "dark_tan",
+      "x": 6,
+      "y": 14,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 10,
+      "brick": "cone_1x1",
+      "color": "pearl_gold",
+      "x": 7,
+      "y": 22,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 11,
+      "brick": "cone_1x1",
+      "color": "pearl_gold",
+      "x": 3,
+      "y": 24,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 11,
+      "brick": "dish_2x2",
+      "color": "dark_slate",
+      "x": 9,
+      "y": 13,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 11,
+      "brick": "tile_1x2",
+      "color": "warm_tan",
+      "x": 1,
+      "y": 15,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 11,
+      "brick": "tile_1x2",
+      "color": "warm_tan",
+      "x": 5,
+      "y": 15,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 11,
+      "brick": "blade_horn_1x2",
+      "color": "dark_slate",
+      "x": 10,
+      "y": 14,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 12,
+      "brick": "blade_horn_1x2",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 16,
+      "z": 2,
+      "rot": 270
+    },
+    {
+      "step": 12,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 12,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 0,
+      "y": 0,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 12,
+      "brick": "slope_1x1_cheese",
+      "color": "wood_brown",
+      "x": 1,
+      "y": 1,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 12,
+      "brick": "slope_1x1_cheese",
+      "color": "wood_brown",
+      "x": 8,
+      "y": 2,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 13,
+      "brick": "slope_1x1_cheese",
+      "color": "wood_brown",
+      "x": 2,
+      "y": 7,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 13,
+      "brick": "slope_1x1_cheese",
+      "color": "wood_brown",
+      "x": 4,
+      "y": 7,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 13,
+      "brick": "slope_1x1_cheese",
+      "color": "wood_brown",
+      "x": 5,
+      "y": 7,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 13,
+      "brick": "slope_1x1_cheese",
+      "color": "wood_brown",
+      "x": 6,
+      "y": 7,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 13,
+      "brick": "slope_1x1_cheese",
+      "color": "wood_brown",
+      "x": 4,
+      "y": 10,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 14,
+      "brick": "slope_1x1_cheese",
+      "color": "wood_brown",
+      "x": 5,
+      "y": 10,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 14,
+      "brick": "slope_1x1_cheese",
+      "color": "wood_brown",
+      "x": 6,
+      "y": 10,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 14,
+      "brick": "slope_1x1_cheese",
+      "color": "wood_brown",
+      "x": 8,
+      "y": 10,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 14,
+      "brick": "slope_1x1_cheese",
+      "color": "wood_brown",
+      "x": 1,
+      "y": 13,
+      "z": 1,
+      "rot": 180
+    },
+    {
+      "step": 14,
+      "brick": "slope_1x1_cheese",
+      "color": "wood_brown",
+      "x": 2,
+      "y": 13,
+      "z": 1,
+      "rot": 180
+    }
+  ]
+}

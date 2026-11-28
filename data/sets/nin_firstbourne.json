@@ -1,0 +1,322 @@
+{
+  "id": "nin_firstbourne",
+  "name": "Firstbourne Dragon",
+  "subtitle": "Ninjago #70652",
+  "theme": "Ninjago",
+  "is_complex": false,
+  "box_color": "#88141e",
+  "accent_color": "#e89618",
+  "steps": 8,
+  "shop_price": 275,
+  "description": "Mother of all dragons sculpted in crimson and jet black with amber wing membranes and saddle.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x6",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 1,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 4,
+      "y": 1,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_2x6",
+      "color": "dark_red",
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x4",
+      "color": "dark_red",
+      "x": 2,
+      "y": 2,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "slope_1x2",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 2,
+      "z": 0,
+      "rot": 180
+    },
+    {
+      "step": 2,
+      "brick": "slope_1x2",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 2,
+      "z": 0,
+      "rot": 180
+    },
+    {
+      "step": 3,
+      "brick": "blade_horn_1x2",
+      "color": "warm_amber",
+      "x": 2,
+      "y": 5,
+      "z": 0,
+      "rot": 180
+    },
+    {
+      "step": 3,
+      "brick": "blade_horn_1x2",
+      "color": "warm_amber",
+      "x": 3,
+      "y": 5,
+      "z": 0,
+      "rot": 180
+    },
+    {
+      "step": 3,
+      "brick": "wing_wedge_2x3",
+      "color": "cherry_red",
+      "x": 4,
+      "y": 4,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "wing_wedge_2x3",
+      "color": "cherry_red",
+      "x": 0,
+      "y": 5,
+      "z": 2,
+      "rot": 270
+    },
+    {
+      "step": 4,
+      "brick": "plate_1x4",
+      "color": "warm_amber",
+      "x": 5,
+      "y": 5,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_1x4",
+      "color": "warm_amber",
+      "x": 0,
+      "y": 6,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "blade_horn_1x2",
+      "color": "warm_amber",
+      "x": 4,
+      "y": 6,
+      "z": 4,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "blade_horn_1x2",
+      "color": "warm_amber",
+      "x": 0,
+      "y": 7,
+      "z": 4,
+      "rot": 270
+    },
+    {
+      "step": 5,
+      "brick": "brick_2x2",
+      "color": "dark_red",
+      "x": 2,
+      "y": 5,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_grille_1x2",
+      "color": "warm_amber",
+      "x": 2,
+      "y": 6,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "slope_2x3",
+      "color": "dark_red",
+      "x": 2,
+      "y": 8,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1_snot",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 11,
+      "z": 6,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1_snot",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 11,
+      "z": 6,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "blade_horn_1x2",
+      "color": "warm_amber",
+      "x": 2,
+      "y": 14,
+      "z": 5,
+      "rot": 180
+    },
+    {
+      "step": 6,
+      "brick": "blade_horn_1x2",
+      "color": "warm_amber",
+      "x": 3,
+      "y": 14,
+      "z": 5,
+      "rot": 180
+    },
+    {
+      "step": 6,
+      "brick": "tile_round_1x1_eye",
+      "color": "pure_white",
+      "x": 2,
+      "y": 11,
+      "z": 6,
+      "rot": 0,
+      "attach": "front"
+    },
+    {
+      "step": 6,
+      "brick": "tile_round_1x1_eye",
+      "color": "pure_white",
+      "x": 3,
+      "y": 11,
+      "z": 6,
+      "rot": 0,
+      "attach": "front"
+    },
+    {
+      "step": 7,
+      "brick": "plate_round_1x1",
+      "color": "warm_amber",
+      "x": 2,
+      "y": 11,
+      "z": 7,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_round_1x1",
+      "color": "warm_amber",
+      "x": 3,
+      "y": 11,
+      "z": 7,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "slope_1x1_cheese",
+      "color": "warm_amber",
+      "x": 3,
+      "y": 5,
+      "z": 2,
+      "rot": 180
+    },
+    {
+      "step": 7,
+      "brick": "slope_1x1_cheese",
+      "color": "warm_amber",
+      "x": 2,
+      "y": 6,
+      "z": 2,
+      "rot": 180
+    },
+    {
+      "step": 8,
+      "brick": "wing_wedge_2x3",
+      "color": "dark_red",
+      "x": 4,
+      "y": 8,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 8,
+      "brick": "wing_wedge_2x3",
+      "color": "dark_red",
+      "x": 0,
+      "y": 9,
+      "z": 3,
+      "rot": 270
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 5,
+      "y": 9,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 0,
+      "y": 10,
+      "z": 3,
+      "rot": 0
+    }
+  ]
+}

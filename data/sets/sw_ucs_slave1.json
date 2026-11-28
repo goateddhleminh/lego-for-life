@@ -1,0 +1,230 @@
+{
+  "id": "sw_ucs_slave1",
+  "name": "UCS Slave I Starship",
+  "subtitle": "Star Wars #75060",
+  "theme": "Star Wars",
+  "is_complex": false,
+  "box_color": "#88141e",
+  "accent_color": "#616b38",
+  "steps": 6,
+  "shop_price": 60,
+  "description": "Collector-scale Firespray patrol ship with weathered olive hull, dark crimson skirt, and cockpit.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 0,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x2",
+      "color": "dark_slate",
+      "x": 2,
+      "y": 1,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "wing_wedge_2x3",
+      "color": "olive_green",
+      "x": 4,
+      "y": 0,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x6",
+      "color": "dark_red",
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "wing_wedge_2x3",
+      "color": "olive_green",
+      "x": 0,
+      "y": 5,
+      "z": 2,
+      "rot": 270
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x4",
+      "color": "dark_red",
+      "x": 2,
+      "y": 6,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "slope_2x3",
+      "color": "olive_green",
+      "x": 2,
+      "y": 9,
+      "z": 4,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_1x4",
+      "color": "dark_slate",
+      "x": 5,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_1x4",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 6,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "tile_grille_1x2",
+      "color": "dark_slate",
+      "x": 2,
+      "y": 9,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "windshield_2x2",
+      "color": "trans_blue",
+      "x": 2,
+      "y": 12,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "cylinder_1x1",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "cylinder_1x1",
+      "color": "dark_slate",
+      "x": 4,
+      "y": 0,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "cone_1x1",
+      "color": "trans_orange",
+      "x": 1,
+      "y": 3,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "cone_1x1",
+      "color": "trans_orange",
+      "x": 4,
+      "y": 3,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "wing_wedge_2x3",
+      "color": "dark_red",
+      "x": 4,
+      "y": 2,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "blade_horn_1x2",
+      "color": "olive_green",
+      "x": 5,
+      "y": 2,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "blade_horn_1x2",
+      "color": "olive_green",
+      "x": 0,
+      "y": 7,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "wing_wedge_2x3",
+      "color": "dark_red",
+      "x": 0,
+      "y": 15,
+      "z": 3,
+      "rot": 270
+    },
+    {
+      "step": 5,
+      "brick": "slope_1x1_cheese",
+      "color": "dark_slate",
+      "x": 2,
+      "y": 9,
+      "z": 2,
+      "rot": 180
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x1_cheese",
+      "color": "dark_slate",
+      "x": 3,
+      "y": 9,
+      "z": 2,
+      "rot": 180
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "trans_blue",
+      "x": 2,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "trans_blue",
+      "x": 3,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "tile_1x2",
+      "color": "olive_green",
+      "x": 2,
+      "y": 12,
+      "z": 5,
+      "rot": 90
+    }
+  ]
+}

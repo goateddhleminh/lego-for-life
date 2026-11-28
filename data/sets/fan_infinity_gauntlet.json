@@ -1,0 +1,175 @@
+{
+  "id": "fan_infinity_gauntlet",
+  "name": "Infinity Gauntlet",
+  "subtitle": "Marvel #76191",
+  "theme": "Castles & Fantasy",
+  "box_color": "#c99422",
+  "accent_color": "#6d2eb8",
+  "steps": 4,
+  "shop_price": 60,
+  "description": "Sculpted brushed-gold collector gauntlet set with all six vibrant Infinity Stones on a dark plinth.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "pearl_gold",
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x3",
+      "color": "pearl_gold",
+      "x": 1,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "pearl_gold",
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1",
+      "color": "pearl_gold",
+      "x": 3,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_2x2",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1",
+      "color": "pearl_gold",
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1",
+      "color": "pearl_gold",
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "pearl_gold",
+      "x": 1,
+      "y": 11,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 11,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_round_1x1",
+      "color": "royal_purple",
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_round_1x1",
+      "color": "fox_orange",
+      "x": 3,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_round_1x1",
+      "color": "frog_green",
+      "x": 1,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "bugatti_azure",
+      "x": 1,
+      "y": 14,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 2,
+      "y": 14,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_1x2",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "rot": 90
+    }
+  ]
+}

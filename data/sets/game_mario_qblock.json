@@ -1,0 +1,130 @@
+{
+  "id": "game_mario_qblock",
+  "name": "Super Mario 64 ? Block",
+  "subtitle": "Super Mario #71391",
+  "theme": "Gaming",
+  "box_color": "#e8b614",
+  "accent_color": "#e8ecf2",
+  "steps": 4,
+  "shop_price": 60,
+  "description": "Golden mystery cube punctuated with clean white corner rivets and iconic top emblem.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x4",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x4",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x4",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x4",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x4",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 7,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x4",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 7,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_4x4",
+      "color": "warm_amber",
+      "x": 0,
+      "y": 10,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_round_1x1",
+      "color": "pure_white",
+      "x": 0,
+      "y": 11,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_round_1x1",
+      "color": "pure_white",
+      "x": 3,
+      "y": 11,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "pure_white",
+      "x": 0,
+      "y": 11,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "pure_white",
+      "x": 3,
+      "y": 11,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_2x2",
+      "color": "pure_white",
+      "x": 1,
+      "y": 11,
+      "z": 1,
+      "rot": 0
+    }
+  ]
+}

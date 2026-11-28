@@ -1,0 +1,328 @@
+{
+  "id": "mc_crafting_table",
+  "name": "Minecraft Crafting Table",
+  "subtitle": "Minecraft #21265",
+  "theme": "Minecraft",
+  "box_color": "#7c4d28",
+  "accent_color": "#4a2d18",
+  "steps": 8,
+  "shop_price": 275,
+  "description": "Display cube crafted in oak and dark brown planks topped with the iconic checkered crafting grid.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "frog_green",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "frog_green",
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x2",
+      "color": "dark_brown",
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_1x2",
+      "color": "dark_brown",
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x4",
+      "color": "wood_brown",
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x4",
+      "color": "wood_brown",
+      "x": 3,
+      "y": 2,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x4",
+      "color": "wood_brown",
+      "x": 1,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x4",
+      "color": "wood_brown",
+      "x": 3,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_4x4",
+      "color": "dark_brown",
+      "x": 1,
+      "y": 8,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_1x1",
+      "color": "dark_brown",
+      "x": 1,
+      "y": 9,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_1x1",
+      "color": "warm_tan",
+      "x": 1,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_1x1",
+      "color": "dark_brown",
+      "x": 1,
+      "y": 9,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_1x1",
+      "color": "warm_tan",
+      "x": 1,
+      "y": 9,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_1x1",
+      "color": "warm_tan",
+      "x": 2,
+      "y": 9,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_1x1",
+      "color": "dark_brown",
+      "x": 2,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_1x1",
+      "color": "warm_tan",
+      "x": 2,
+      "y": 9,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_1x1",
+      "color": "dark_brown",
+      "x": 2,
+      "y": 9,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_1x1",
+      "color": "dark_brown",
+      "x": 3,
+      "y": 9,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_1x1",
+      "color": "warm_tan",
+      "x": 3,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_1x1",
+      "color": "dark_brown",
+      "x": 3,
+      "y": 9,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_1x1",
+      "color": "warm_tan",
+      "x": 3,
+      "y": 9,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_1x1",
+      "color": "warm_tan",
+      "x": 4,
+      "y": 9,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_1x1",
+      "color": "dark_brown",
+      "x": 4,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_1x1",
+      "color": "warm_tan",
+      "x": 4,
+      "y": 9,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_1x1",
+      "color": "dark_brown",
+      "x": 4,
+      "y": 9,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "tile_1x2",
+      "color": "light_grey",
+      "x": 1,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "sky_cyan",
+      "x": 4,
+      "y": 10,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "brick_1x2",
+      "color": "wood_brown",
+      "x": 5,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "brick_1x1",
+      "color": "dark_brown",
+      "x": 5,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_1x2",
+      "color": "frog_green",
+      "x": 4,
+      "y": 11,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 7,
+      "brick": "brick_1x1",
+      "color": "wood_brown",
+      "x": 5,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 5,
+      "y": 7,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "slope_1x1_cheese",
+      "color": "dark_brown",
+      "x": 5,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_1x2",
+      "color": "wood_brown",
+      "x": 0,
+      "y": 10,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 8,
+      "brick": "brick_1x1",
+      "color": "dark_brown",
+      "x": 0,
+      "y": 11,
+      "z": 3,
+      "rot": 0
+    }
+  ]
+}

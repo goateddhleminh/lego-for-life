@@ -1,0 +1,130 @@
+{
+  "id": "game_piranha_plant",
+  "name": "Super Mario Piranha Plant",
+  "subtitle": "Super Mario #71426",
+  "theme": "Gaming",
+  "box_color": "#cc1e2b",
+  "accent_color": "#1fa83b",
+  "steps": 4,
+  "shop_price": 60,
+  "description": "White-spotted crimson Piranha Plant rising gracefully from a bright green Warp Pipe.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "frog_green",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "frog_green",
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "frog_green",
+      "x": 0,
+      "y": 7,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "lime_green",
+      "x": 1,
+      "y": 8,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "slope_1x2",
+      "color": "lime_green",
+      "x": 2,
+      "y": 8,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "cylinder_1x1",
+      "color": "lime_green",
+      "x": 1,
+      "y": 11,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "slope_1x2",
+      "color": "lime_green",
+      "x": 0,
+      "y": 14,
+      "z": 1,
+      "rot": 270
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "cherry_red",
+      "x": 1,
+      "y": 17,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_2x2",
+      "color": "pure_white",
+      "x": 1,
+      "y": 20,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_2x2",
+      "color": "cherry_red",
+      "x": 1,
+      "y": 21,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "pure_white",
+      "x": 1,
+      "y": 24,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "pure_white",
+      "x": 2,
+      "y": 24,
+      "z": 2,
+      "rot": 0
+    }
+  ]
+}

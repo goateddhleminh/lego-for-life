@@ -1,0 +1,257 @@
+{
+  "id": "nin_dragon_stone_shrine",
+  "name": "Dragon Stone Shrine",
+  "subtitle": "Ninjago #71819",
+  "theme": "Ninjago",
+  "is_complex": false,
+  "box_color": "#8d96a3",
+  "accent_color": "#df84ad",
+  "steps": 6,
+  "shop_price": 140,
+  "description": "Tranquil cliffside stone shrine framed by pink sakura blossoms, mossy water, and curved eaves.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x6",
+      "color": "sky_cyan",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "dark_slate",
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "cylinder_1x1",
+      "color": "blossom_pink",
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "cylinder_1x1",
+      "color": "blossom_pink",
+      "x": 5,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "arch_1x4",
+      "color": "light_grey",
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x3",
+      "color": "light_grey",
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x3",
+      "color": "light_grey",
+      "x": 4,
+      "y": 2,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_4x6",
+      "color": "dark_green",
+      "x": 0,
+      "y": 5,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "blade_horn_1x2",
+      "color": "blossom_pink",
+      "x": 0,
+      "y": 6,
+      "z": 0,
+      "rot": 270
+    },
+    {
+      "step": 3,
+      "brick": "blade_horn_1x2",
+      "color": "blossom_pink",
+      "x": 4,
+      "y": 6,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "blade_horn_1x2",
+      "color": "blossom_pink",
+      "x": 0,
+      "y": 6,
+      "z": 3,
+      "rot": 270
+    },
+    {
+      "step": 3,
+      "brick": "blade_horn_1x2",
+      "color": "blossom_pink",
+      "x": 4,
+      "y": 6,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x4",
+      "color": "light_grey",
+      "x": 1,
+      "y": 6,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "tile_grille_1x2",
+      "color": "blossom_pink",
+      "x": 2,
+      "y": 9,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_4x4",
+      "color": "dark_green",
+      "x": 1,
+      "y": 10,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_2x2",
+      "color": "light_grey",
+      "x": 2,
+      "y": 11,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 0,
+      "y": 8,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 5,
+      "y": 8,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "cone_2x2",
+      "color": "dark_green",
+      "x": 2,
+      "y": 14,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "cone_1x1",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 18,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "blossom_pink",
+      "x": 0,
+      "y": 6,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "blossom_pink",
+      "x": 5,
+      "y": 6,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_1x2",
+      "color": "blossom_pink",
+      "x": 2,
+      "y": 11,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 1,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 4,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x2",
+      "color": "dark_green",
+      "x": 3,
+      "y": 18,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x2",
+      "color": "dark_green",
+      "x": 1,
+      "y": 21,
+      "z": 1,
+      "rot": 270
+    }
+  ]
+}

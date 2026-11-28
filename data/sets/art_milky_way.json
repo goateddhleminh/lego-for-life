@@ -1,0 +1,319 @@
+{
+  "id": "art_milky_way",
+  "name": "The Milky Way Galaxy",
+  "subtitle": "Art #31212",
+  "theme": "Botanicals & Art",
+  "box_color": "#6d2eb8",
+  "accent_color": "#1ea6d6",
+  "steps": 7,
+  "shop_price": 275,
+  "description": "Rich 3D relief cosmos blending deep space violet, magenta nebulae, bright cyan stars, and gold dust.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "penguin_black",
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x3",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x3",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 1,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1",
+      "color": "navy_blue",
+      "x": 1,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1",
+      "color": "royal_purple",
+      "x": 2,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1",
+      "color": "magenta",
+      "x": 3,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1",
+      "color": "navy_blue",
+      "x": 4,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 5,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "royal_purple",
+      "x": 1,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "lavender",
+      "x": 2,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "blossom_pink",
+      "x": 3,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "sky_cyan",
+      "x": 4,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 5,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x1",
+      "color": "sky_cyan",
+      "x": 1,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x1",
+      "color": "pure_white",
+      "x": 2,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x1",
+      "color": "crown_yellow",
+      "x": 3,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "royal_purple",
+      "x": 4,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 5,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "navy_blue",
+      "x": 1,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "sky_cyan",
+      "x": 2,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "brick_1x1",
+      "color": "magenta",
+      "x": 3,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "brick_1x1",
+      "color": "navy_blue",
+      "x": 4,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 5,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "navy_blue",
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "navy_blue",
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_1x4",
+      "color": "penguin_black",
+      "x": 0,
+      "y": 16,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 7,
+      "brick": "plate_1x2",
+      "color": "penguin_black",
+      "x": 4,
+      "y": 16,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 7,
+      "brick": "tile_1x2",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 17,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 7,
+      "brick": "tile_1x2",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 17,
+      "z": 1,
+      "rot": 90
+    }
+  ]
+}

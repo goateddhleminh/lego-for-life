@@ -1,0 +1,337 @@
+{
+  "id": "fan_lion_knights_castle",
+  "name": "Lion Knights' Castle",
+  "subtitle": "Icons #10305",
+  "theme": "Castles & Fantasy",
+  "box_color": "#8d96a3",
+  "accent_color": "#cc1e2b",
+  "steps": 9,
+  "shop_price": 275,
+  "description": "90th anniversary medieval stone stronghold featuring battlement towers, drawbridge arch, and crimson banners.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "frog_green",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "frog_green",
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "light_grey",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_2x2",
+      "color": "light_grey",
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "light_grey",
+      "x": 2,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "arch_1x3",
+      "color": "light_grey",
+      "x": 2,
+      "y": 4,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "plate_2x4",
+      "color": "cherry_red",
+      "x": 1,
+      "y": 7,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x2",
+      "color": "light_grey",
+      "x": 2,
+      "y": 8,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "light_grey",
+      "x": 0,
+      "y": 8,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "light_grey",
+      "x": 4,
+      "y": 8,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "cone_2x2",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 11,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "cone_2x2",
+      "color": "dark_slate",
+      "x": 4,
+      "y": 11,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_2x2",
+      "color": "cherry_red",
+      "x": 2,
+      "y": 11,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_2x2",
+      "color": "light_grey",
+      "x": 2,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "cone_2x2",
+      "color": "dark_slate",
+      "x": 2,
+      "y": 15,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 2,
+      "y": 19,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "light_grey",
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "light_grey",
+      "x": 5,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "tile_1x2",
+      "color": "cherry_red",
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x2",
+      "color": "light_grey",
+      "x": 0,
+      "y": 4,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "brick_1x2",
+      "color": "light_grey",
+      "x": 5,
+      "y": 4,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "cone_1x1",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 7,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "cone_1x1",
+      "color": "dark_slate",
+      "x": 5,
+      "y": 7,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 4,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "slope_1x1_cheese",
+      "color": "light_grey",
+      "x": 1,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "slope_1x1_cheese",
+      "color": "light_grey",
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_1x2",
+      "color": "cherry_red",
+      "x": 0,
+      "y": 10,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_1x2",
+      "color": "cherry_red",
+      "x": 5,
+      "y": 10,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 0,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "pearl_gold",
+      "x": 5,
+      "y": 11,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "brick_1x2",
+      "color": "cherry_red",
+      "x": 2,
+      "y": 2,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 9,
+      "brick": "slope_1x1_cheese",
+      "color": "dark_slate",
+      "x": 2,
+      "y": 5,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "slope_1x1_cheese",
+      "color": "dark_slate",
+      "x": 3,
+      "y": 5,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 15,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 4,
+      "y": 15,
+      "z": 0,
+      "rot": 0
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+{
+  "id": "mc_creeper_mine",
+  "name": "The Creeper Mine",
+  "subtitle": "Minecraft #21155",
+  "theme": "Minecraft",
+  "box_color": "#1fa83b",
+  "accent_color": "#c99422",
+  "steps": 6,
+  "shop_price": 140,
+  "description": "Brick-built giant Creeper monument overlooking an Overworld gold ore mine and glowing torches.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "dark_tan",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "dark_tan",
+      "x": 4,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x2",
+      "color": "frog_green",
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_1x2",
+      "color": "frog_green",
+      "x": 4,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_1x2",
+      "color": "pearl_gold",
+      "x": 4,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x4",
+      "color": "light_grey",
+      "x": 1,
+      "y": 2,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1",
+      "color": "frog_green",
+      "x": 3,
+      "y": 1,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x3",
+      "color": "frog_green",
+      "x": 1,
+      "y": 5,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 5,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "frog_green",
+      "x": 1,
+      "y": 5,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 3,
+      "y": 4,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x3",
+      "color": "frog_green",
+      "x": 1,
+      "y": 5,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_1x1",
+      "color": "frog_green",
+      "x": 2,
+      "y": 8,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_2x4",
+      "color": "frog_green",
+      "x": 1,
+      "y": 8,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "plate_2x2",
+      "color": "lime_green",
+      "x": 1,
+      "y": 11,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_1x2",
+      "color": "lime_green",
+      "x": 2,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x2",
+      "color": "wood_brown",
+      "x": 4,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_round_1x1",
+      "color": "trans_orange",
+      "x": 4,
+      "y": 12,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x2",
+      "color": "light_grey",
+      "x": 5,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "frog_green",
+      "x": 5,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_1x2",
+      "color": "dark_tan",
+      "x": 4,
+      "y": 12,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "brick_1x1",
+      "color": "light_grey",
+      "x": 5,
+      "y": 4,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_1x2",
+      "color": "light_grey",
+      "x": 0,
+      "y": 5,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 6,
+      "brick": "brick_1x1",
+      "color": "frog_green",
+      "x": 0,
+      "y": 6,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 5,
+      "y": 7,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x1_cheese",
+      "color": "frog_green",
+      "x": 5,
+      "y": 7,
+      "z": 1,
+      "rot": 0
+    }
+  ]
+}

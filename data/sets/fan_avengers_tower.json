@@ -1,0 +1,355 @@
+{
+  "id": "fan_avengers_tower",
+  "name": "Avengers Tower",
+  "subtitle": "Marvel #76269",
+  "theme": "Castles & Fantasy",
+  "box_color": "#1b7ee0",
+  "accent_color": "#8e99a8",
+  "steps": 9,
+  "shop_price": 520,
+  "description": "Soaring blue-glass superhero skyscraper topped with a cantilevered Stark landing deck.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_4x4",
+      "color": "dark_slate",
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "bugatti_azure",
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "bugatti_azure",
+      "x": 3,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "bugatti_azure",
+      "x": 0,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x1",
+      "color": "bugatti_azure",
+      "x": 3,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "arch_1x3",
+      "color": "bugatti_azure",
+      "x": 0,
+      "y": 1,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "arch_1x3",
+      "color": "bugatti_azure",
+      "x": 0,
+      "y": 1,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 2,
+      "brick": "plate_round_1x1",
+      "color": "frog_green",
+      "x": 1,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "plate_round_1x1",
+      "color": "frog_green",
+      "x": 2,
+      "y": 1,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_round_1x1",
+      "color": "frog_green",
+      "x": 1,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_round_1x1",
+      "color": "frog_green",
+      "x": 2,
+      "y": 1,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_1x1",
+      "color": "metallic_silver",
+      "x": 0,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_1x1",
+      "color": "metallic_silver",
+      "x": 3,
+      "y": 4,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_1x1",
+      "color": "metallic_silver",
+      "x": 0,
+      "y": 4,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_1x1",
+      "color": "metallic_silver",
+      "x": 3,
+      "y": 4,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "plate_4x4",
+      "color": "bugatti_azure",
+      "x": 0,
+      "y": 5,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "tile_1x2",
+      "color": "metallic_silver",
+      "x": 1,
+      "y": 6,
+      "z": 0,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "tile_1x2",
+      "color": "metallic_silver",
+      "x": 1,
+      "y": 6,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "plate_1x2",
+      "color": "bugatti_azure",
+      "x": 0,
+      "y": 6,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "plate_1x2",
+      "color": "bugatti_azure",
+      "x": 3,
+      "y": 6,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "brick_2x2",
+      "color": "bugatti_azure",
+      "x": 1,
+      "y": 6,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "slope_1x1_cheese",
+      "color": "metallic_silver",
+      "x": 0,
+      "y": 7,
+      "z": 1,
+      "rot": 270
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x1_cheese",
+      "color": "metallic_silver",
+      "x": 3,
+      "y": 7,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x1_cheese",
+      "color": "metallic_silver",
+      "x": 0,
+      "y": 7,
+      "z": 2,
+      "rot": 270
+    },
+    {
+      "step": 6,
+      "brick": "slope_1x1_cheese",
+      "color": "metallic_silver",
+      "x": 3,
+      "y": 7,
+      "z": 2,
+      "rot": 90
+    },
+    {
+      "step": 6,
+      "brick": "plate_2x2",
+      "color": "metallic_silver",
+      "x": 1,
+      "y": 9,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "brick_2x2",
+      "color": "bugatti_azure",
+      "x": 1,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 6,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 3,
+      "y": 6,
+      "z": 0,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 0,
+      "y": 6,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 3,
+      "y": 6,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "plate_2x2",
+      "color": "bugatti_azure",
+      "x": 1,
+      "y": 13,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "brick_2x2",
+      "color": "bugatti_azure",
+      "x": 1,
+      "y": 14,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 8,
+      "brick": "cone_2x2",
+      "color": "metallic_silver",
+      "x": 1,
+      "y": 17,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "plate_round_1x1",
+      "color": "metallic_silver",
+      "x": 2,
+      "y": 21,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "plate_round_1x1",
+      "color": "metallic_silver",
+      "x": 1,
+      "y": 21,
+      "z": 2,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "cone_1x1",
+      "color": "metallic_silver",
+      "x": 1,
+      "y": 21,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 9,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 24,
+      "z": 1,
+      "rot": 0
+    }
+  ]
+}

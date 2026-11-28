@@ -1,0 +1,266 @@
+{
+  "id": "pir_skulls_eye_schooner",
+  "name": "Skull's Eye Schooner",
+  "subtitle": "Pirates #6286",
+  "theme": "Pirates & Adventure",
+  "is_complex": false,
+  "box_color": "#222630",
+  "accent_color": "#cc1e2b",
+  "steps": 7,
+  "shop_price": 140,
+  "description": "Fearsome dark-hulled 1993 pirate warship rigged with towering black-trimmed sails and brass cannon.",
+  "bricks": [
+    {
+      "step": 1,
+      "brick": "plate_2x6",
+      "color": "sky_cyan",
+      "x": 1,
+      "y": 0,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 1,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "plate_2x4",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 1,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 1,
+      "brick": "brick_1x4",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 2,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_1x4",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 2,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "brick_2x3",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 2,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "slope_inv_1x2",
+      "color": "dark_brown",
+      "x": 1,
+      "y": 5,
+      "z": 7,
+      "rot": 0
+    },
+    {
+      "step": 2,
+      "brick": "slope_inv_1x2",
+      "color": "dark_brown",
+      "x": 2,
+      "y": 5,
+      "z": 7,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "plate_2x6",
+      "color": "warm_tan",
+      "x": 1,
+      "y": 5,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "brick_2x2",
+      "color": "dark_brown",
+      "x": 1,
+      "y": 6,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 3,
+      "brick": "tile_grille_1x2",
+      "color": "cherry_red",
+      "x": 1,
+      "y": 9,
+      "z": 1,
+      "rot": 90
+    },
+    {
+      "step": 3,
+      "brick": "cylinder_1x1",
+      "color": "dark_brown",
+      "x": 1,
+      "y": 6,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "cylinder_1x1",
+      "color": "dark_brown",
+      "x": 2,
+      "y": 6,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x4",
+      "color": "pure_white",
+      "x": 0,
+      "y": 9,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "brick_1x4",
+      "color": "pure_white",
+      "x": 0,
+      "y": 9,
+      "z": 5,
+      "rot": 90
+    },
+    {
+      "step": 4,
+      "brick": "plate_1x4",
+      "color": "dark_brown",
+      "x": 0,
+      "y": 12,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "plate_1x4",
+      "color": "cherry_red",
+      "x": 0,
+      "y": 12,
+      "z": 5,
+      "rot": 90
+    },
+    {
+      "step": 5,
+      "brick": "cone_1x1",
+      "color": "penguin_black",
+      "x": 1,
+      "y": 13,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "cone_1x1",
+      "color": "penguin_black",
+      "x": 2,
+      "y": 13,
+      "z": 5,
+      "rot": 0
+    },
+    {
+      "step": 5,
+      "brick": "blade_horn_1x2",
+      "color": "cherry_red",
+      "x": 1,
+      "y": 8,
+      "z": 7,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 1,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "plate_round_1x1",
+      "color": "crown_yellow",
+      "x": 2,
+      "y": 10,
+      "z": 1,
+      "rot": 0
+    },
+    {
+      "step": 6,
+      "brick": "brick_1x4",
+      "color": "pure_white",
+      "x": 0,
+      "y": 16,
+      "z": 3,
+      "rot": 90
+    },
+    {
+      "step": 6,
+      "brick": "plate_1x4",
+      "color": "pure_white",
+      "x": 0,
+      "y": 16,
+      "z": 5,
+      "rot": 90
+    },
+    {
+      "step": 7,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 0,
+      "y": 19,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_round_1x1",
+      "color": "cherry_red",
+      "x": 3,
+      "y": 19,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "dish_2x2",
+      "color": "dark_brown",
+      "x": 1,
+      "y": 19,
+      "z": 3,
+      "rot": 0
+    },
+    {
+      "step": 7,
+      "brick": "plate_round_1x1",
+      "color": "pure_white",
+      "x": 1,
+      "y": 20,
+      "z": 3,
+      "rot": 0
+    }
+  ]
+}
