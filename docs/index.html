@@ -87,8 +87,15 @@ body {
 	width: 0%;
 	height: 100%;
 	border-radius: 999px;
-	background: linear-gradient(90deg, #f0a228, #ffbe4d);
+	background: linear-gradient(90deg, #f0a228, #ffbe4d, #f0a228);
+	background-size: 200% 100%;
 	transition: width 0.18s ease-out;
+	animation: shimmer 1.6s linear infinite;
+}
+
+@keyframes shimmer {
+	0% { background-position: 200% 0; }
+	100% { background-position: -200% 0; }
 }
 
 #status-label {
@@ -136,7 +143,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":12337756,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":12343308,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
@@ -171,7 +178,7 @@ const engine = new Engine(GODOT_CONFIG);
 				const pct = Math.min(100, Math.round((current / total) * 100));
 				progressFill.style.width = pct + '%';
 				if (pct >= 99) {
-					statusLabel.textContent = 'Starting WebGL2 3D Studio & loading 224 sets...';
+					statusLabel.textContent = 'Starting WebGL2 3D Studio & warming shaders...';
 				} else {
 					const mbCur = (current / (1024 * 1024)).toFixed(1);
 					const mbTot = (total / (1024 * 1024)).toFixed(1);

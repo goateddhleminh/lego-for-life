@@ -87,8 +87,15 @@ body {
 	width: 0%;
 	height: 100%;
 	border-radius: 999px;
-	background: linear-gradient(90deg, #f0a228, #ffbe4d);
+	background: linear-gradient(90deg, #f0a228, #ffbe4d, #f0a228);
+	background-size: 200% 100%;
 	transition: width 0.18s ease-out;
+	animation: shimmer 1.6s linear infinite;
+}
+
+@keyframes shimmer {
+	0% { background-position: 200% 0; }
+	100% { background-position: -200% 0; }
 }
 
 #status-label {
@@ -169,7 +176,7 @@ const engine = new Engine(GODOT_CONFIG);
 				const pct = Math.min(100, Math.round((current / total) * 100));
 				progressFill.style.width = pct + '%';
 				if (pct >= 99) {
-					statusLabel.textContent = 'Starting WebGL2 3D Studio & loading 224 sets...';
+					statusLabel.textContent = 'Starting WebGL2 3D Studio & warming shaders...';
 				} else {
 					const mbCur = (current / (1024 * 1024)).toFixed(1);
 					const mbTot = (total / (1024 * 1024)).toFixed(1);

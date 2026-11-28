@@ -197,9 +197,20 @@ func get_abs_material(color_key: String, highlight_outline: bool = false) -> Mat
 	if _mat_cache.has(cache_key):
 		return _mat_cache[cache_key]
 
-	var mat := ShaderMaterial.new()
-	mat.shader = _abs_shader
-	mat.set_shader_parameter("base_color", get_color(color_key))
+	var mat: Material
+	if OS.has_feature("web"):
+		# Share the single compiled StandardMaterial3D shader on WebGL2 for instant cold-cache boot!
+		var sm := StandardMaterial3D.new()
+		sm.albedo_color = get_color(color_key)
+		sm.roughness = 0.22
+		sm.metallic = 0.0
+		mat = sm
+	else:
+		var shm := ShaderMaterial.new()
+		shm.shader = _abs_shader
+		shm.set_shader_parameter("base_color", get_color(color_key))
+		mat = shm
+
 	if highlight_outline and _outline_shader != null:
 		var out_mat := ShaderMaterial.new()
 		out_mat.shader = _outline_shader
@@ -211,7 +222,7 @@ func get_abs_material(color_key: String, highlight_outline: bool = false) -> Mat
 
 
 func set_brick_hover_amount(brick_node: Node, amount: float) -> void:
-	if not is_instance_valid(brick_node):
+	if OS.has_feature("web") or not is_instance_valid(brick_node):
 		return
 	if brick_node is GeometryInstance3D:
 		(brick_node as GeometryInstance3D).set_instance_shader_parameter("hover_amount", amount)
@@ -220,7 +231,7 @@ func set_brick_hover_amount(brick_node: Node, amount: float) -> void:
 
 
 func set_brick_finish_pulse(brick_node: Node, amount: float) -> void:
-	if not is_instance_valid(brick_node):
+	if OS.has_feature("web") or not is_instance_valid(brick_node):
 		return
 	if brick_node is GeometryInstance3D:
 		(brick_node as GeometryInstance3D).set_instance_shader_parameter("finish_pulse", amount)

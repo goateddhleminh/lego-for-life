@@ -57,6 +57,8 @@ func build_world() -> void:
 	_build_studio_furniture()
 	_build_museum_gallery()
 	_spawn_sunbeam_dust_motes()
+	if OS.has_feature("web"):
+		_strip_clearcoat_for_web(self)
 	refresh_all_pedestals()
 
 	# Listen for live museum renames & time-of-day lighting changes!
@@ -129,16 +131,22 @@ func apply_time_of_day(tod_idx: int) -> void:
 			bed_lamp_energy = 1.85
 
 	var is_compat := RenderingServer.get_current_rendering_method() == "gl_compatibility"
+	var is_web := OS.has_feature("web")
 	var l_scale := 0.72 if is_compat else 1.0
 	var a_scale := 0.66 if is_compat else 1.0
 
 	var tw := create_tween().set_parallel(true)
-	tw.tween_property(_sky_mat, "sky_top_color", top_col, 0.55)
-	tw.tween_property(_sky_mat, "sky_horizon_color", hor_col, 0.55)
+	if is_web:
+		tw.tween_property(_env, "background_color", top_col.lerp(hor_col, 0.35), 0.55)
+		tw.tween_property(_env, "ambient_light_color", hor_col.lerp(Color.WHITE, 0.45), 0.55)
+		tw.tween_property(_env, "ambient_light_energy", clampf(amb_energy * 1.9, 0.32, 0.72), 0.55)
+	else:
+		tw.tween_property(_sky_mat, "sky_top_color", top_col, 0.55)
+		tw.tween_property(_sky_mat, "sky_horizon_color", hor_col, 0.55)
+		tw.tween_property(_env, "ambient_light_energy", amb_energy * a_scale, 0.55)
 	tw.tween_property(_sun_light, "light_color", sun_col, 0.55)
 	tw.tween_property(_sun_light, "light_energy", sun_energy * l_scale, 0.55)
 	tw.tween_property(_sun_light, "rotation_degrees", sun_rot, 0.55)
-	tw.tween_property(_env, "ambient_light_energy", amb_energy * a_scale, 0.55)
 	if is_instance_valid(_studio_fill):
 		tw.tween_property(_studio_fill, "light_energy", fill_energy * l_scale, 0.55)
 	if is_instance_valid(_bedside_light):
@@ -175,11 +183,20 @@ func _setup_environment() -> void:
 	_env.sky = sky
 	var is_compat := RenderingServer.get_current_rendering_method() == "gl_compatibility"
 	var is_web := OS.has_feature("web")
-	_env.background_mode = Environment.BG_SKY
-	_env.ambient_light_source = Environment.AMBIENT_SOURCE_SKY
-	_env.ambient_light_energy = 0.22 if is_compat else 0.28
+	if is_web:
+		# Skip heavy WebGL2 ProceduralSky radiance cubemap convolution for ultra-fast cold-cache browser boot!
+		_env.background_mode = Environment.BG_COLOR
+		_env.background_color = Color("#7ab0e4")
+		_env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
+		_env.ambient_light_color = Color("#f8eedc")
+		_env.ambient_light_energy = 0.56
+		_env.reflected_light_source = Environment.REFLECTION_SOURCE_DISABLED
+	else:
+		_env.background_mode = Environment.BG_SKY
+		_env.ambient_light_source = Environment.AMBIENT_SOURCE_SKY
+		_env.ambient_light_energy = 0.22 if is_compat else 0.28
 	_env.tonemap_mode = Environment.TONE_MAPPER_ACES
-	_env.tonemap_exposure = 0.78 if is_compat else 0.90
+	_env.tonemap_exposure = 0.84 if is_web else (0.78 if is_compat else 0.90)
 
 	if not is_compat:
 		_env.ssao_enabled = true
@@ -223,36 +240,46 @@ func _setup_environment() -> void:
 	_studio_fill.name = "StudioWarmFill"
 	_studio_fill.position = Vector3(0.4, 3.1, 1.4)
 	_studio_fill.light_color = Color("#ffedd4")
-	_studio_fill.light_energy = 0.40 if is_compat else 0.55
-	_studio_fill.omni_range = 9.5
+	_studio_fill.light_energy = 0.52 if is_web else (0.40 if is_compat else 0.55)
+	_studio_fill.omni_range = 11.0 if is_web else 9.5
 	add_child(_studio_fill)
 
-	# Soft Shop corner accent spot illuminating both the counter showcase & boxed shelves!
-	var shop_spot := SpotLight3D.new()
-	shop_spot.position = Vector3(-2.3, 3.35, 1.25)
-	shop_spot.light_color = Color("#fff2dc")
-	shop_spot.light_energy = 1.45 if is_compat else 2.10
-	shop_spot.spot_range = 7.5
-	shop_spot.spot_angle = 56.0
-	shop_spot.spot_attenuation = 1.15
-	shop_spot.shadow_enabled = not is_web
-	shop_spot.shadow_blur = 1.5
-	add_child(shop_spot)
-	shop_spot.look_at(Vector3(-4.4, 1.25, 1.35), Vector3.UP)
+	if is_web:
+		# Single clean warm gallery OmniLight on WebGL2 keeps fragment light loops & shader compile ultra-fast!
+		var mus_fill := OmniLight3D.new()
+		mus_fill.name = "MuseumWarmFill"
+		mus_fill.position = Vector3(11.6, 3.8, 0.0)
+		mus_fill.light_color = Color("#fff3dd")
+		mus_fill.light_energy = 0.72
+		mus_fill.omni_range = 14.0
+		add_child(mus_fill)
+	else:
+		# Soft Shop corner accent spot illuminating both the counter showcase & boxed shelves!
+		var shop_spot := SpotLight3D.new()
+		shop_spot.position = Vector3(-2.3, 3.35, 1.25)
+		shop_spot.light_color = Color("#fff2dc")
+		shop_spot.light_energy = 1.45 if is_compat else 2.10
+		shop_spot.spot_range = 7.5
+		shop_spot.spot_angle = 56.0
+		shop_spot.spot_attenuation = 1.15
+		shop_spot.shadow_enabled = true
+		shop_spot.shadow_blur = 1.5
+		add_child(shop_spot)
+		shop_spot.look_at(Vector3(-4.4, 1.25, 1.35), Vector3.UP)
 
-	# Museum gallery warm architectural ceiling downlights
-	for mx in [7.6, 11.6, 15.6]:
-		var ml := SpotLight3D.new()
-		ml.position = Vector3(mx, 4.55, 0.0)
-		ml.rotation_degrees = Vector3(-90.0, 0.0, 0.0)
-		ml.light_color = Color("#fff3dd")
-		ml.light_energy = 0.98 if is_compat else 1.55
-		ml.spot_range = 9.0
-		ml.spot_angle = 66.0
-		ml.spot_attenuation = 1.1
-		ml.shadow_enabled = (mx == 11.6) and not is_web
-		ml.shadow_blur = 1.8
-		add_child(ml)
+		# Museum gallery warm architectural ceiling downlights
+		for mx in [7.6, 11.6, 15.6]:
+			var ml := SpotLight3D.new()
+			ml.position = Vector3(mx, 4.55, 0.0)
+			ml.rotation_degrees = Vector3(-90.0, 0.0, 0.0)
+			ml.light_color = Color("#fff3dd")
+			ml.light_energy = 0.98 if is_compat else 1.55
+			ml.spot_range = 9.0
+			ml.spot_angle = 66.0
+			ml.spot_attenuation = 1.1
+			ml.shadow_enabled = (mx == 11.6)
+			ml.shadow_blur = 1.8
+			add_child(ml)
 
 
 func _build_studio_room() -> void:
@@ -297,8 +324,9 @@ func _build_studio_room() -> void:
 	for i in range(4):
 		var bx := -1.35 + i * 0.90
 		var col_m := _make_std_mat(accent_colors[i], 0.22)
-		col_m.clearcoat_enabled = true
-		col_m.clearcoat = 0.4
+		if not OS.has_feature("web"):
+			col_m.clearcoat_enabled = true
+			col_m.clearcoat = 0.4
 		_add_box("WallBrick_%d" % i, Vector3(bx, 2.58, -4.31), Vector3(0.56, 0.28, 0.12), col_m, false)
 		for sx in [-0.14, 0.14]:
 			var stud := MeshInstance3D.new()
@@ -379,6 +407,7 @@ func _build_desk_station() -> void:
 	desk_hero_spot.spot_angle = 46.0
 	desk_hero_spot.spot_attenuation = 1.15
 	desk_hero_spot.shadow_enabled = not OS.has_feature("web")
+	desk_hero_spot.visible = not OS.has_feature("web")
 	desk_hero_spot.shadow_bias = 0.008
 	desk_hero_spot.shadow_normal_bias = 0.7
 	desk_hero_spot.shadow_blur = 1.25
@@ -791,8 +820,9 @@ func _add_gallery_wall_poster(pos: Vector3, rot_deg: Vector3, set_id: String, fr
 		var mat := StandardMaterial3D.new()
 		mat.albedo_texture = art_tex
 		mat.roughness = 0.28
-		mat.clearcoat_enabled = true
-		mat.clearcoat = 0.35
+		if not OS.has_feature("web"):
+			mat.clearcoat_enabled = true
+			mat.clearcoat = 0.35
 		qm.material = mat
 		mi.mesh = qm
 		mi.position = Vector3(0.0, 0.0, 0.036)
@@ -809,8 +839,9 @@ func apply_box_art_to_lid(lid_node: Node, set_id: String) -> void:
 		var mat := StandardMaterial3D.new()
 		mat.albedo_texture = tex
 		mat.roughness = 0.24
-		mat.clearcoat_enabled = true
-		mat.clearcoat = 0.42
+		if not OS.has_feature("web"):
+			mat.clearcoat_enabled = true
+			mat.clearcoat = 0.42
 		mat.uv1_scale = Vector3(1.0, 1.0, 1.0)
 		cover_mi.material_override = mat
 
@@ -876,10 +907,113 @@ func refresh_all_pedestals(animate_idx: int = -1) -> void:
 
 # --- Geometry helpers ---
 
-func _make_shader_mat(path: String) -> ShaderMaterial:
+func _make_shader_mat(path: String) -> Material:
+	if OS.has_feature("web"):
+		return _make_web_fast_mat(path)
 	var sm := ShaderMaterial.new()
 	sm.shader = load(path)
 	return sm
+
+
+func _make_web_fast_mat(path: String) -> StandardMaterial3D:
+	## Uses shared StandardMaterial3D + crisp procedural ImageTextures on HTML5 WebGL2 so
+	## browsers compile ONLY 1 opaque shader instead of 15+ heavy custom shaders on first load!
+	var m := StandardMaterial3D.new()
+	if "cutting_mat" in path:
+		var w := 256
+		var h := 168
+		var img := Image.create(w, h, false, Image.FORMAT_RGB8)
+		img.fill(Color("#097642"))
+		var line_c := Color("#d8f0e2")
+		var pad_x := 14
+		var pad_y := 10
+		# Border + crisp 18x12 studio cutting mat grid
+		for x in range(pad_x, w - pad_x):
+			img.set_pixel(x, pad_y, line_c)
+			img.set_pixel(x, h - pad_y - 1, line_c)
+		for y in range(pad_y, h - pad_y):
+			img.set_pixel(pad_x, y, line_c)
+			img.set_pixel(w - pad_x - 1, y, line_c)
+		for gx in range(1, 18):
+			var px := pad_x + int(round(float(w - pad_x * 2) * float(gx) / 18.0))
+			for y in range(pad_y, h - pad_y):
+				img.set_pixel(px, y, line_c if gx == 9 else Color("#6cc297"))
+		for gy in range(1, 12):
+			var py := pad_y + int(round(float(h - pad_y * 2) * float(gy) / 12.0))
+			for x in range(pad_x, w - pad_x):
+				img.set_pixel(x, py, line_c if gy == 6 else Color("#6cc297"))
+		m.albedo_texture = ImageTexture.create_from_image(img)
+		m.roughness = 0.72
+		return m
+	elif "hardwood_floor" in path:
+		var img := Image.create(128, 128, false, Image.FORMAT_RGB8)
+		for y in range(128):
+			var plank := y / 22
+			var seam_y := (y % 22) == 0
+			var tone := 0.90 + float((plank * 37) % 10) * 0.020
+			for x in range(128):
+				var seam_x := ((x + plank * 47) % 64) == 0
+				var g := sin(float(y) * 0.8 + float(x) * 0.09) * 0.035
+				var c := Color(0.68 * tone + g, 0.45 * tone + g * 0.7, 0.24 * tone + g * 0.4)
+				if seam_y or seam_x:
+					c = c.darkened(0.50)
+				img.set_pixel(x, y, c)
+		m.albedo_texture = ImageTexture.create_from_image(img)
+		m.uv1_scale = Vector3(5.5, 5.5, 1.0)
+		m.roughness = 0.56
+		return m
+	elif "wood_desk" in path:
+		var img := Image.create(128, 128, false, Image.FORMAT_RGB8)
+		for y in range(128):
+			var plank := y / 21
+			var seam := (y % 21) == 0
+			var tone := 0.93 + float((plank * 23) % 7) * 0.018
+			for x in range(128):
+				var g := sin(float(y) * 1.1 + sin(float(x) * 0.12) * 1.8) * 0.04
+				var c := Color(0.72 * tone + g, 0.43 * tone + g * 0.6, 0.19 * tone + g * 0.3)
+				if seam:
+					c = c.darkened(0.42)
+				img.set_pixel(x, y, c)
+		m.albedo_texture = ImageTexture.create_from_image(img)
+		m.roughness = 0.44
+		return m
+	elif "marble_vein" in path:
+		var img := Image.create(128, 128, false, Image.FORMAT_RGB8)
+		for y in range(128):
+			for x in range(128):
+				var grout := (x % 64 == 0) or (y % 64 == 0)
+				var v := pow(1.0 - absf(sin((float(x) * 0.08 + float(y) * 0.06 + sin(float(x) * 0.05) * 1.6))), 6.0)
+				var c := Color(0.86, 0.84, 0.80).lerp(Color(0.68, 0.64, 0.56), v * 0.45)
+				if grout:
+					c = Color(0.56, 0.53, 0.49)
+				img.set_pixel(x, y, c)
+		m.albedo_texture = ImageTexture.create_from_image(img)
+		m.uv1_scale = Vector3(6.5, 5.0, 1.0)
+		m.roughness = 0.22
+		return m
+	elif "woven_rug" in path:
+		var img := Image.create(128, 96, false, Image.FORMAT_RGB8)
+		for y in range(96):
+			for x in range(128):
+				var border := (x >= 5 and x <= 122 and y >= 5 and y <= 90) and not (x >= 8 and x <= 119 and y >= 8 and y <= 87)
+				var wv := 0.94 + float((x + y) % 2) * 0.08
+				img.set_pixel(x, y, Color(0.84, 0.79, 0.70) if border else Color(0.18 * wv, 0.31 * wv, 0.40 * wv))
+		m.albedo_texture = ImageTexture.create_from_image(img)
+		m.roughness = 0.88
+		return m
+	elif "velvet_carpet" in path:
+		var img := Image.create(64, 64, false, Image.FORMAT_RGB8)
+		for y in range(64):
+			for x in range(64):
+				var stripe := (y >= 4 and y <= 6) or (y >= 57 and y <= 59)
+				img.set_pixel(x, y, Color(0.84, 0.66, 0.24) if stripe else Color(0.48, 0.09, 0.14))
+		m.albedo_texture = ImageTexture.create_from_image(img)
+		m.roughness = 0.82
+		return m
+	# studio_plaster fallback
+	m.albedo_color = Color("#ece6dc")
+	m.roughness = 0.84
+	return m
 
 
 func _make_std_mat(color: Color, roughness: float = 0.5, metallic: float = 0.0, alpha: float = 1.0) -> StandardMaterial3D:
@@ -975,3 +1109,21 @@ func _tint_meshes(node: Node, mat: Material) -> void:
 		(node as MeshInstance3D).material_override = mat
 	for c in node.get_children():
 		_tint_meshes(c, mat)
+
+
+func _strip_clearcoat_for_web(node: Node) -> void:
+	## Disables clearcoat permutations on imported Blender GLB materials under WebGL2 so
+	## browsers compile ONE single fast opaque shader instead of stalling on first-load compilation.
+	if node is MeshInstance3D:
+		var mi := node as MeshInstance3D
+		if mi.material_override is StandardMaterial3D:
+			(mi.material_override as StandardMaterial3D).clearcoat_enabled = false
+		if mi.mesh != null:
+			for s in range(mi.mesh.get_surface_count()):
+				var sm := mi.get_active_material(s)
+				if sm is StandardMaterial3D and (sm as StandardMaterial3D).clearcoat_enabled:
+					var dup := (sm as StandardMaterial3D).duplicate() as StandardMaterial3D
+					dup.clearcoat_enabled = false
+					mi.set_surface_override_material(s, dup)
+	for c in node.get_children():
+		_strip_clearcoat_for_web(c)

@@ -42,19 +42,21 @@ func setup(idx: int) -> void:
 	_model_mount.position = Vector3(0.0, 1.075, 0.0)
 	add_child(_model_mount)
 
-	# Subtle warm gallery showcase light inside glass dome
+	# Subtle warm gallery showcase light inside glass dome (disabled when empty on WebGL2 for fast boot!)
 	_rarity_light = OmniLight3D.new()
 	_rarity_light.position = Vector3(0.0, 1.54, 0.0)
 	_rarity_light.light_color = Color("#fff2d6")
 	_rarity_light.light_energy = 0.45
 	_rarity_light.omni_range = 1.6
+	_rarity_light.visible = not OS.has_feature("web")
 	add_child(_rarity_light)
 
-	# Floating sparkle emitter (activated for Rare / Epic / Legendary / Mythic displays!)
-	_particles = _create_sparkle_emitter()
-	_particles.position = Vector3(0.0, 1.24, 0.0)
-	_particles.emitting = false
-	add_child(_particles)
+	# Floating sparkle emitter (skip WebGL2 transform-feedback GPUParticles on Web for instant startup!)
+	if not OS.has_feature("web"):
+		_particles = _create_sparkle_emitter()
+		_particles.position = Vector3(0.0, 1.24, 0.0)
+		_particles.emitting = false
+		add_child(_particles)
 
 	# Crisp floating gallery info plaque on the front of the pedestal
 	_plaque_label = Label3D.new()
@@ -101,7 +103,9 @@ func refresh_display(animate_drop: bool = false) -> void:
 			_art_plaque_mesh.visible = false
 		_rarity_light.light_color = Color("#fff2dc")
 		_rarity_light.light_energy = 0.35
-		_particles.emitting = false
+		_rarity_light.visible = not OS.has_feature("web")
+		if _particles != null:
+			_particles.emitting = false
 		_interact_body.set_meta("interact_prompt", "Place LEGO set on pedestal %d" % (pedestal_idx + 1))
 		return
 
@@ -149,18 +153,21 @@ func refresh_display(animate_drop: bool = false) -> void:
 			var pmat := StandardMaterial3D.new()
 			pmat.albedo_texture = art_tex
 			pmat.roughness = 0.24
-			pmat.clearcoat_enabled = true
-			pmat.clearcoat = 0.38
+			if not OS.has_feature("web"):
+				pmat.clearcoat_enabled = true
+				pmat.clearcoat = 0.38
 			_art_plaque_mesh.material_override = pmat
 			_art_plaque_mesh.visible = true
 		else:
 			_art_plaque_mesh.visible = false
 
+	_rarity_light.visible = true
 	_rarity_light.light_color = qcol.lerp(Color.WHITE, 0.35)
 	_rarity_light.light_energy = 1.25 if quality in ["LEGENDARY", "MYTHIC"] else 0.75
-	_particles.emitting = quality in ["RARE", "EPIC", "LEGENDARY", "MYTHIC"]
-	if _particles.process_material is ParticleProcessMaterial:
-		(_particles.process_material as ParticleProcessMaterial).color = qcol
+	if _particles != null:
+		_particles.emitting = quality in ["RARE", "EPIC", "LEGENDARY", "MYTHIC"]
+		if _particles.process_material is ParticleProcessMaterial:
+			(_particles.process_material as ParticleProcessMaterial).color = qcol
 
 	_interact_body.set_meta("interact_prompt", "Inspect %s (%s · +%d/s)" % [set_name, qmeta["label"], rate])
 
