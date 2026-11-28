@@ -38,7 +38,7 @@ func setup(target_screen_mesh: MeshInstance3D) -> void:
 	screen_viewport = SubViewport.new()
 	screen_viewport.name = "IPadScreenViewport"
 	screen_viewport.size = Vector2i(1280, 850)
-	screen_viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
+	screen_viewport.render_target_update_mode = SubViewport.UPDATE_ONCE
 	screen_viewport.transparent_bg = false
 	add_child(screen_viewport)
 
@@ -90,8 +90,8 @@ func _build_ui_tree() -> void:
 	preview_viewport.size = Vector2i(852, 720)
 	preview_viewport.own_world_3d = true
 	preview_viewport.transparent_bg = true
-	preview_viewport.msaa_3d = Viewport.MSAA_4X
-	preview_viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
+	preview_viewport.msaa_3d = Viewport.MSAA_DISABLED if OS.has_feature("web") else Viewport.MSAA_4X
+	preview_viewport.render_target_update_mode = SubViewport.UPDATE_DISABLED
 	svc.add_child(preview_viewport)
 	_setup_preview_world()
 
@@ -291,6 +291,10 @@ func show_idle(custom_subtitle: String = "") -> void:
 	if not custom_subtitle.is_empty():
 		var vb: VBoxContainer = _idle_panel.get_child(0)
 		(vb.get_child(1) as Label).text = custom_subtitle
+	if preview_viewport != null:
+		preview_viewport.render_target_update_mode = SubViewport.UPDATE_DISABLED
+	if screen_viewport != null:
+		screen_viewport.render_target_update_mode = SubViewport.UPDATE_ONCE
 
 
 func play_scan_import_animation(set_name: String) -> void:
@@ -298,6 +302,10 @@ func play_scan_import_animation(set_name: String) -> void:
 	_build_panel.visible = false
 	_celebrate_panel.visible = false
 	_scan_overlay.visible = true
+	if preview_viewport != null:
+		preview_viewport.render_target_update_mode = SubViewport.UPDATE_DISABLED
+	if screen_viewport != null:
+		screen_viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
 	_scan_status_lbl.text = "Importing manual  ·  %s" % set_name
 	_scan_bar.position.y = 0.0
 	var tw := create_tween()
@@ -311,6 +319,10 @@ func show_build_step(set_data: Dictionary, current_step: int, placed_count: int,
 	_celebrate_panel.visible = false
 	_scan_overlay.visible = false
 	_build_panel.visible = true
+	if screen_viewport != null:
+		screen_viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
+	if preview_viewport != null:
+		preview_viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
 
 	var bricks: Array = set_data.get("bricks", [])
 	_center_offset = BrickCatalog.compute_set_center_offset(bricks)
@@ -415,6 +427,10 @@ func show_celebration(elapsed_sec: float, set_rarity: String, quality_text: Stri
 	_build_panel.visible = false
 	_scan_overlay.visible = false
 	_celebrate_panel.visible = true
+	if preview_viewport != null:
+		preview_viewport.render_target_update_mode = SubViewport.UPDATE_DISABLED
+	if screen_viewport != null:
+		screen_viewport.render_target_update_mode = SubViewport.UPDATE_ONCE
 	_cel_time_lbl.text = StudioTheme.format_time(elapsed_sec)
 	var rmeta: Dictionary = GameState.SET_RARITY_META.get(set_rarity, GameState.SET_RARITY_META["COMMON"])
 	_cel_set_rarity_lbl.text = "%s set" % rmeta["label"]

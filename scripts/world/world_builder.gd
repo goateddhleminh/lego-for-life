@@ -174,11 +174,12 @@ func _setup_environment() -> void:
 	sky.sky_material = _sky_mat
 	_env.sky = sky
 	var is_compat := RenderingServer.get_current_rendering_method() == "gl_compatibility"
+	var is_web := OS.has_feature("web")
 	_env.background_mode = Environment.BG_SKY
 	_env.ambient_light_source = Environment.AMBIENT_SOURCE_SKY
-	_env.ambient_light_energy = 0.19 if is_compat else 0.28
+	_env.ambient_light_energy = 0.22 if is_compat else 0.28
 	_env.tonemap_mode = Environment.TONE_MAPPER_ACES
-	_env.tonemap_exposure = 0.74 if is_compat else 0.90
+	_env.tonemap_exposure = 0.78 if is_compat else 0.90
 
 	if not is_compat:
 		_env.ssao_enabled = true
@@ -195,10 +196,11 @@ func _setup_environment() -> void:
 		_env.ssr_fade_in = 0.12
 		_env.ssr_fade_out = 1.6
 
-	_env.glow_enabled = true
-	_env.glow_intensity = 0.25 if is_compat else 0.42
-	_env.glow_bloom = 0.04 if is_compat else 0.08
-	_env.glow_hdr_threshold = 1.35 if is_compat else 1.18
+	if not is_web:
+		_env.glow_enabled = true
+		_env.glow_intensity = 0.25 if is_compat else 0.42
+		_env.glow_bloom = 0.04 if is_compat else 0.08
+		_env.glow_hdr_threshold = 1.35 if is_compat else 1.18
 
 	we.environment = _env
 	add_child(we)
@@ -210,10 +212,10 @@ func _setup_environment() -> void:
 	_sun_light.shadow_enabled = true
 	_sun_light.shadow_bias = 0.015
 	_sun_light.shadow_normal_bias = 1.1
-	_sun_light.shadow_blur = 1.35
-	_sun_light.directional_shadow_mode = DirectionalLight3D.SHADOW_PARALLEL_4_SPLITS
-	_sun_light.directional_shadow_blend_splits = true
-	_sun_light.directional_shadow_max_distance = 34.0
+	_sun_light.shadow_blur = 1.0 if is_web else 1.35
+	_sun_light.directional_shadow_mode = DirectionalLight3D.SHADOW_ORTHOGONAL if is_web else DirectionalLight3D.SHADOW_PARALLEL_4_SPLITS
+	_sun_light.directional_shadow_blend_splits = not is_web
+	_sun_light.directional_shadow_max_distance = 28.0 if is_web else 34.0
 	_sun_light.rotation_degrees = Vector3(-44.0, -38.0, 0.0)
 	add_child(_sun_light)
 
@@ -233,7 +235,7 @@ func _setup_environment() -> void:
 	shop_spot.spot_range = 7.5
 	shop_spot.spot_angle = 56.0
 	shop_spot.spot_attenuation = 1.15
-	shop_spot.shadow_enabled = true
+	shop_spot.shadow_enabled = not is_web
 	shop_spot.shadow_blur = 1.5
 	add_child(shop_spot)
 	shop_spot.look_at(Vector3(-4.4, 1.25, 1.35), Vector3.UP)
@@ -248,7 +250,7 @@ func _setup_environment() -> void:
 		ml.spot_range = 9.0
 		ml.spot_angle = 66.0
 		ml.spot_attenuation = 1.1
-		ml.shadow_enabled = (mx == 11.6)
+		ml.shadow_enabled = (mx == 11.6) and not is_web
 		ml.shadow_blur = 1.8
 		add_child(ml)
 
@@ -376,7 +378,7 @@ func _build_desk_station() -> void:
 	desk_hero_spot.spot_range = 4.2
 	desk_hero_spot.spot_angle = 46.0
 	desk_hero_spot.spot_attenuation = 1.15
-	desk_hero_spot.shadow_enabled = true
+	desk_hero_spot.shadow_enabled = not OS.has_feature("web")
 	desk_hero_spot.shadow_bias = 0.008
 	desk_hero_spot.shadow_normal_bias = 0.7
 	desk_hero_spot.shadow_blur = 1.25
@@ -821,6 +823,9 @@ func get_pedestal_by_idx(idx: int) -> MuseumPedestalNode:
 
 
 func _spawn_sunbeam_dust_motes() -> void:
+	# Skip WebGL2 transform-feedback GPUParticles at boot on Web for instant Frame #1 startup!
+	if OS.has_feature("web"):
+		return
 	for cfg in [[Vector3(0.0, 1.9, 0.5), Vector3(3.6, 1.3, 3.0), 34], [Vector3(11.6, 2.4, 0.0), Vector3(5.8, 1.6, 3.2), 48]]:
 		var p := GPUParticles3D.new()
 		p.position = cfg[0]
