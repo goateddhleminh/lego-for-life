@@ -141,6 +141,22 @@ body {
 
 		<script src="$GODOT_URL"></script>
 		<script>
+// Prevent Alt from stealing browser menu focus (used for Roblox-style Mouse Lock / Free toggle)
+// and prevent right-click context menu when orbiting camera or rotating bricks!
+window.addEventListener('keydown', function (e) {
+	if (e.key === 'Alt' || e.code === 'AltLeft' || e.code === 'AltRight' || e.key === 'Tab') {
+		e.preventDefault();
+	}
+}, { passive: false });
+window.addEventListener('keyup', function (e) {
+	if (e.key === 'Alt' || e.code === 'AltLeft' || e.code === 'AltRight') {
+		e.preventDefault();
+	}
+}, { passive: false });
+window.addEventListener('contextmenu', function (e) {
+	e.preventDefault();
+});
+
 const GODOT_CONFIG = $GODOT_CONFIG;
 const GODOT_THREADS_ENABLED = $GODOT_THREADS_ENABLED;
 const engine = new Engine(GODOT_CONFIG);

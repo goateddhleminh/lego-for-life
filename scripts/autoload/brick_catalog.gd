@@ -92,6 +92,7 @@ var _box_art_cache: Dictionary = {}
 var _abs_shader: Shader
 var _ghost_mat: ShaderMaterial
 var _outline_shader: Shader
+var _outline_mat: ShaderMaterial
 var _mythic_mat: ShaderMaterial
 var _legendary_mat: StandardMaterial3D
 
@@ -107,15 +108,21 @@ func _init_special_materials() -> void:
 	_ghost_mat.shader = ghost_shader
 
 	_outline_shader = load("res://assets/shaders/cyan_outline.gdshader")
+	if _outline_shader != null:
+		_outline_mat = ShaderMaterial.new()
+		_outline_mat.shader = _outline_shader
+		_outline_mat.set_shader_parameter("outline_color", Color("#33e6ff"))
+		_outline_mat.set_shader_parameter("outline_width", 0.0026)
 
 	# 24K Gold Metallic ABS finish for LEGENDARY quality builds
 	_legendary_mat = StandardMaterial3D.new()
 	_legendary_mat.albedo_color = Color("#ffca3a")
 	_legendary_mat.metallic = 0.90
 	_legendary_mat.roughness = 0.16
-	_legendary_mat.clearcoat_enabled = true
-	_legendary_mat.clearcoat = 0.72
-	_legendary_mat.clearcoat_roughness = 0.10
+	if not OS.has_feature("web"):
+		_legendary_mat.clearcoat_enabled = true
+		_legendary_mat.clearcoat = 0.72
+		_legendary_mat.clearcoat_roughness = 0.10
 	_legendary_mat.emission_enabled = true
 	_legendary_mat.emission = Color("#ffaa18")
 	_legendary_mat.emission_energy_multiplier = 0.22
@@ -199,24 +206,25 @@ func get_abs_material(color_key: String, highlight_outline: bool = false) -> Mat
 
 	var mat: Material
 	if OS.has_feature("web"):
-		# Share the single compiled StandardMaterial3D shader on WebGL2 for instant cold-cache boot!
+		# Share the single compiled StandardMaterial3D shader on WebGL2 for instant cold-cache boot & zero unboxing stalls!
 		var sm := StandardMaterial3D.new()
 		sm.albedo_color = get_color(color_key)
 		sm.roughness = 0.22
 		sm.metallic = 0.0
+		if highlight_outline:
+			# Subtle cyan rim glow using already-compiled StandardMaterial3D (avoids custom next_pass WebGL2 compile!)
+			sm.emission_enabled = true
+			sm.emission = Color("#24d8ff")
+			sm.emission_energy_multiplier = 0.26
 		mat = sm
 	else:
 		var shm := ShaderMaterial.new()
 		shm.shader = _abs_shader
 		shm.set_shader_parameter("base_color", get_color(color_key))
+		if highlight_outline and _outline_mat != null:
+			shm.next_pass = _outline_mat
 		mat = shm
 
-	if highlight_outline and _outline_shader != null:
-		var out_mat := ShaderMaterial.new()
-		out_mat.shader = _outline_shader
-		out_mat.set_shader_parameter("outline_color", Color("#33e6ff"))
-		out_mat.set_shader_parameter("outline_width", 0.0026)
-		mat.next_pass = out_mat
 	_mat_cache[cache_key] = mat
 	return mat
 
@@ -263,11 +271,28 @@ func instantiate_brick(brick_id: String, color_key: String, quality_tier: String
 		elif quality_tier == "MYTHIC":
 			mat = _mythic_mat
 		_apply_material_recursive(visual, mat)
-	elif highlight_outline and _outline_shader != null:
-		# For multi-material eye tile, apply outline next-pass on a duplicated material
-		_apply_outline_to_existing(visual)
+	else:
+		if OS.has_feature("web"):
+			_strip_web_clearcoat(visual)
+		if highlight_outline and _outline_shader != null:
+			# For multi-material eye tile, apply outline next-pass on a duplicated material
+			_apply_outline_to_existing(visual)
 
 	return root
+
+
+func _strip_web_clearcoat(node: Node) -> void:
+	if node is MeshInstance3D:
+		var mi := node as MeshInstance3D
+		if mi.mesh != null:
+			for s in range(mi.mesh.get_surface_count()):
+				var sm := mi.get_active_material(s)
+				if sm is StandardMaterial3D and (sm as StandardMaterial3D).clearcoat_enabled:
+					var dup := (sm as StandardMaterial3D).duplicate() as StandardMaterial3D
+					dup.clearcoat_enabled = false
+					mi.set_surface_override_material(s, dup)
+	for c in node.get_children():
+		_strip_web_clearcoat(c)
 
 
 func apply_quality_finish(model_root: Node3D, quality_tier: String) -> void:
@@ -431,6 +456,8 @@ func _apply_material_recursive(node: Node, mat: Material) -> void:
 
 
 func _apply_outline_to_existing(node: Node) -> void:
+	if OS.has_feature("web") or _outline_mat == null:
+		return
 	if node is MeshInstance3D:
 		var mi := node as MeshInstance3D
 		if mi.mesh != null:
@@ -438,11 +465,7 @@ func _apply_outline_to_existing(node: Node) -> void:
 				var orig := mi.get_active_material(s)
 				if orig != null:
 					var dup := orig.duplicate()
-					var out_mat := ShaderMaterial.new()
-					out_mat.shader = _outline_shader
-					out_mat.set_shader_parameter("outline_color", Color("#33e6ff"))
-					out_mat.set_shader_parameter("outline_width", 0.0024)
-					dup.next_pass = out_mat
+					dup.next_pass = _outline_mat
 					mi.set_surface_override_material(s, dup)
 	for c in node.get_children():
 		_apply_outline_to_existing(c)

@@ -12,6 +12,7 @@ signal next_step_requested()
 signal check_build_requested()
 signal help_requested()
 signal profile_requested()
+signal mouse_lock_toggle_requested()
 signal stand_up_requested()
 signal switch_box_requested()
 signal roulette_landed(quality: String, reward: Dictionary)
@@ -27,6 +28,9 @@ var _museum_lbl: Label
 var _displayed_coins: float = 100.0
 var _coin_tween: Tween
 var _delta_anchor: Control
+var _mouse_lock_btn: Button
+var _mouse_lock_dot: Panel
+var _is_mouse_locked: bool = true
 
 var _crosshair: Control
 var _prompt_pill: PanelContainer
@@ -166,7 +170,25 @@ func _build_hud() -> void:
 
 	tr_row.add_child(StudioTheme.make_divider_v(20))
 
+	# Compact Roblox-style [Alt] Lock / Free mouse toggle
+	var lock_group := HBoxContainer.new()
+	lock_group.add_theme_constant_override("separation", 6)
+	lock_group.alignment = BoxContainer.ALIGNMENT_CENTER
+	_mouse_lock_dot = StudioTheme.make_dot(StudioTheme.ACCENT, 8)
+	lock_group.add_child(_mouse_lock_dot)
+	_mouse_lock_btn = StudioTheme.make_button("Lock", "secondary", 34, 62)
+	_mouse_lock_btn.focus_mode = Control.FOCUS_NONE
+	_mouse_lock_btn.pressed.connect(func() -> void:
+		mouse_lock_toggle_requested.emit()
+	)
+	lock_group.add_child(_mouse_lock_btn)
+	lock_group.add_child(StudioTheme.make_keycap("Alt"))
+	tr_row.add_child(lock_group)
+
+	tr_row.add_child(StudioTheme.make_divider_v(20))
+
 	var prof_btn := StudioTheme.make_button("Profile", "secondary", 34, 76)
+	prof_btn.focus_mode = Control.FOCUS_NONE
 	prof_btn.pressed.connect(func() -> void:
 		AudioManager.play_ui_click()
 		profile_requested.emit()
@@ -337,10 +359,23 @@ func _add_stat_chip(parent: HBoxContainer, label_txt: String, val_txt: String) -
 # PUBLIC HUD API
 # ============================================================
 
+func set_mouse_lock_state(locked: bool) -> void:
+	_is_mouse_locked = locked
+	if _mouse_lock_btn != null:
+		_mouse_lock_btn.text = "Lock" if locked else "Free"
+	if _mouse_lock_dot != null:
+		var dot_sb := StyleBoxFlat.new()
+		dot_sb.bg_color = StudioTheme.ACCENT if locked else StudioTheme.ROYAL
+		dot_sb.set_corner_radius_all(4)
+		_mouse_lock_dot.add_theme_stylebox_override("panel", dot_sb)
+	if _crosshair != null and _desk_bar != null:
+		_crosshair.visible = (not _desk_bar.visible) and _is_mouse_locked
+
+
 func set_desk_mode(in_desk: bool) -> void:
 	var was_vis := _desk_bar.visible
 	_desk_bar.visible = in_desk
-	_crosshair.visible = not in_desk
+	_crosshair.visible = (not in_desk) and _is_mouse_locked
 	_toast_pill.modulate.a = 0.0
 	if in_desk:
 		_prompt_pill.visible = false

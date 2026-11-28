@@ -40,6 +40,7 @@ func _ready() -> void:
 	add_child(player)
 	player.interactable_hovered.connect(_on_fp_hovered)
 	player.interact_requested.connect(_on_fp_interact)
+	player.mouse_lock_changed.connect(_on_mouse_lock_changed)
 
 	_glide_cam = Camera3D.new()
 	_glide_cam.name = "CameraGlide"
@@ -69,6 +70,7 @@ func _ready() -> void:
 	hud.check_build_requested.connect(func() -> void: build_station.check_build_manually())
 	hud.help_requested.connect(_open_help_modal)
 	hud.profile_requested.connect(_open_profile_modal)
+	hud.mouse_lock_toggle_requested.connect(_toggle_mouse_lock)
 	hud.stand_up_requested.connect(_stand_up_from_desk)
 	hud.switch_box_requested.connect(_open_box_selector_modal)
 	hud.roulette_landed.connect(func(q: String, r: Dictionary) -> void:
@@ -96,9 +98,35 @@ func _ready() -> void:
 	sleep_layer.add_child(_sleep_curtain)
 
 	_enter_walking_mode()
+	hud.set_mouse_lock_state(player.mouse_locked)
 	if OS.has_feature("web"):
 		print("[LegoForLife] Studio ready!")
-		hud.show_toast("Click screen to look around  ·  WASD to walk  ·  E to interact", StudioTheme.ACCENT)
+		hud.show_toast("Move mouse to look  ·  Press Alt for Lock/Free mouse  ·  E to interact", StudioTheme.ACCENT)
+
+
+func _on_mouse_lock_changed(locked: bool) -> void:
+	hud.set_mouse_lock_state(locked)
+
+
+func _toggle_mouse_lock() -> void:
+	if mode != Mode.WALKING or _is_gliding:
+		return
+	var locked := player.toggle_mouse_lock()
+	AudioManager.play_switch_click()
+	hud.show_toast(
+		"Mouse locked to view  ·  Press Alt to free cursor" if locked else "Free mouse mode  ·  Right-drag to look  ·  Press Alt to lock",
+		StudioTheme.ACCENT if locked else StudioTheme.ROYAL
+	)
+
+
+func _input(event: InputEvent) -> void:
+	if _is_gliding:
+		return
+	# Catch [Alt] globally in _input so GUI focus never steals the Lock/Free mouse toggle!
+	if event is InputEventKey and (event as InputEventKey).pressed and not (event as InputEventKey).echo:
+		if (event as InputEventKey).keycode == KEY_ALT and mode == Mode.WALKING and not modals.is_open():
+			_toggle_mouse_lock()
+			get_viewport().set_input_as_handled()
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -113,7 +141,8 @@ func _unhandled_input(event: InputEvent) -> void:
 		return
 
 	if event is InputEventKey and (event as InputEventKey).pressed and not (event as InputEventKey).echo:
-		if (event as InputEventKey).keycode == KEY_TAB:
+		var kc := (event as InputEventKey).keycode
+		if kc == KEY_TAB:
 			if modals.is_open():
 				modals.close_modal()
 			elif build_station.state != BuildStation.State.CELEBRATING:
@@ -126,8 +155,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		elif mode == Mode.DESK and build_station.state != BuildStation.State.CELEBRATING:
 			_stand_up_from_desk()
 		elif mode == Mode.WALKING:
-			if Input.mouse_mode == Input.MOUSE_MODE_CAPTURED:
-				_open_help_modal()
+			_open_help_modal()
 
 
 func _enter_walking_mode(animate_glide: bool = false) -> void:
@@ -138,6 +166,8 @@ func _enter_walking_mode(animate_glide: bool = false) -> void:
 	if was_seated:
 		build_station.exit_desk_view()
 	hud.set_desk_mode(false)
+	# Immediately restore user's Lock/Free preference so cursor never lingers unlocked!
+	player.restore_mouse_mode()
 	if animate_glide and was_seated:
 		AudioManager.play_camera_whoosh()
 		_glide_between(from_cam, player.camera, func() -> void:
@@ -371,6 +401,8 @@ func _on_modal_closed() -> void:
 		mode = Mode.DESK
 		Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
 	else:
+		# Immediately snap mouse back to user's Lock / Free state the instant the Shop/Modal closes!
+		player.restore_mouse_mode()
 		_zoom_back_to_player()
 
 
@@ -399,10 +431,6 @@ func _on_celebration_claimed(go_to_museum: bool) -> void:
 	], StudioTheme.POSITIVE)
 	if go_to_museum:
 		_enter_walking_mode()
-	if OS.has_feature("web"):
-		print("[LegoForLife] Studio ready!")
-		hud.show_toast("Click screen to look around  ·  WASD to walk  ·  E to interact", StudioTheme.ACCENT)
-		player.position = Vector3(2.4, 0.1, 0.0)
-		player.rotation.y = deg_to_rad(-90.0)
+		player.teleport_to(Vector3(2.4, 0.1, 0.0), -90.0)
 	else:
 		_open_box_selector_modal()

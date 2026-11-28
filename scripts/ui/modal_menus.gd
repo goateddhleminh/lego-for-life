@@ -1338,7 +1338,7 @@ func open_help() -> void:
 	_open_with("Studio controls", "Realistic unboxing, free-placement building, cozy room items & museum curation", 840, 580, StudioTheme.ACCENT)
 
 	var sections := [
-		["Studio movement", "WASD to walk, Shift to sprint, Mouse to look, E or Left-click to interact with any station (Build Desk, Brick Shop, Lucky Roller, Bed, Bookshelf, Radio, Curator Podium, and Pedestals). Press Tab anytime for your Builder profile."],
+		["Studio movement", "WASD to walk, Shift to sprint, Mouse to look, Alt to toggle Lock/Free mouse (like Roblox), E or Left-click to interact with any station (Build Desk, Brick Shop, Lucky Roller, Bed, Bookshelf, Radio, Curator Podium, and Pedestals). Press Tab anytime for your Builder profile."],
 		["Realistic unboxing", "Open the sealed box, click each numbered plastic pack once to cut its red tear strip, click again to pour bricks onto the desk, and click the printed Guide Map to scan it into Brick Guide OS."],
 		["Free-placement building", "Hold Left-mouse on any brick in the tray, drag it onto the cutting mat, press R or Right-click while holding to rotate 90 degrees, and release to snap onto studs. Hold and drag placed bricks to adjust mistakes anytime."],
 		["Cozy studio life", "Rest or sleep in your studio bed to switch between Morning, Daylight, Sunset, and Night while collecting rested museum coins, read the Builder's Library bookshelf, toggle cozy studio radio music, and rename your Museum at the Curator Podium."],

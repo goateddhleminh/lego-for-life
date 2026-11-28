@@ -32,6 +32,10 @@ var _cel_rate_lbl: Label
 var _preview_yaw: float = -34.0
 var _preview_target_yaw: float = -34.0
 var _center_offset: Vector3 = Vector3.ZERO
+var _last_timer_sec: int = -1
+var _preview_dirty_frames: int = 0
+var _rendered_set_id: String = ""
+var _rendered_step: int = -1
 
 
 func setup(target_screen_mesh: MeshInstance3D) -> void:
@@ -55,13 +59,26 @@ func setup(target_screen_mesh: MeshInstance3D) -> void:
 
 
 func _process(delta: float) -> void:
-	if preview_pivot != null:
-		_preview_yaw = lerpf(_preview_yaw, _preview_target_yaw, clampf(delta * 10.0, 0.0, 1.0))
-		preview_pivot.rotation_degrees.y = _preview_yaw
+	if preview_pivot != null and _build_panel != null and _build_panel.visible:
+		if absf(_preview_yaw - _preview_target_yaw) > 0.08:
+			_preview_yaw = lerpf(_preview_yaw, _preview_target_yaw, clampf(delta * 10.0, 0.0, 1.0))
+			preview_pivot.rotation_degrees.y = _preview_yaw
+			_request_manual_redraw()
+		elif _preview_dirty_frames > 0:
+			_preview_dirty_frames -= 1
+			_request_manual_redraw()
+
+
+func _request_manual_redraw() -> void:
+	if preview_viewport != null:
+		preview_viewport.render_target_update_mode = SubViewport.UPDATE_ONCE
+	if screen_viewport != null:
+		screen_viewport.render_target_update_mode = SubViewport.UPDATE_ONCE
 
 
 func rotate_preview(delta_deg: float) -> void:
 	_preview_target_yaw += delta_deg
+	_request_manual_redraw()
 
 
 func _build_ui_tree() -> void:
@@ -87,7 +104,8 @@ func _build_ui_tree() -> void:
 	_build_panel.add_child(svc)
 
 	preview_viewport = SubViewport.new()
-	preview_viewport.size = Vector2i(852, 720)
+	# Lighter 480x405 stretched resolution + ON-DEMAND rendering eliminates 60fps double-3D-world lag on Web!
+	preview_viewport.size = Vector2i(480, 405) if OS.has_feature("web") else Vector2i(852, 720)
 	preview_viewport.own_world_3d = true
 	preview_viewport.transparent_bg = true
 	preview_viewport.msaa_3d = Viewport.MSAA_DISABLED if OS.has_feature("web") else Viewport.MSAA_4X
@@ -288,6 +306,8 @@ func show_idle(custom_subtitle: String = "") -> void:
 	_celebrate_panel.visible = false
 	_scan_overlay.visible = false
 	_idle_panel.visible = true
+	_rendered_set_id = ""
+	_rendered_step = -1
 	if not custom_subtitle.is_empty():
 		var vb: VBoxContainer = _idle_panel.get_child(0)
 		(vb.get_child(1) as Label).text = custom_subtitle
@@ -319,19 +339,26 @@ func show_build_step(set_data: Dictionary, current_step: int, placed_count: int,
 	_celebrate_panel.visible = false
 	_scan_overlay.visible = false
 	_build_panel.visible = true
-	if screen_viewport != null:
-		screen_viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
-	if preview_viewport != null:
-		preview_viewport.render_target_update_mode = SubViewport.UPDATE_ALWAYS
 
 	var bricks: Array = set_data.get("bricks", [])
-	_center_offset = BrickCatalog.compute_set_center_offset(bricks)
-
+	var set_id: String = str(set_data.get("id", ""))
 	_step_num_lbl.text = str(current_step)
 	_step_total_lbl.text = "of %d" % int(set_data.get("steps", 1))
 	_set_name_lbl.text = str(set_data.get("name", ""))
 	_match_lbl.text = "Placed on mat: %d of %d" % [placed_count, bricks.size()]
 	update_timer(elapsed_sec)
+
+	# Skip expensive 3D preview rebuild when only placed_count changed on the same step!
+	if set_id == _rendered_set_id and current_step == _rendered_step:
+		if screen_viewport != null:
+			screen_viewport.render_target_update_mode = SubViewport.UPDATE_ONCE
+		return
+
+	_rendered_set_id = set_id
+	_rendered_step = current_step
+	_preview_dirty_frames = 3
+	_request_manual_redraw()
+	_center_offset = BrickCatalog.compute_set_center_offset(bricks)
 
 	for c in preview_pivot.get_children():
 		c.queue_free()
@@ -353,6 +380,7 @@ func show_build_step(set_data: Dictionary, current_step: int, placed_count: int,
 		var is_cur_step := (st == current_step)
 		var b_node := BrickCatalog.instantiate_brick(entry["brick"], entry["color"], "COMMON", is_cur_step)
 		b_node.transform = BrickCatalog.compute_entry_transform(entry, _center_offset)
+		_disable_preview_shadows(b_node)
 		preview_pivot.add_child(b_node)
 		var b_sz := BrickCatalog.get_brick_size(entry["brick"])
 		var b_fp := BrickCatalog.get_footprint_dims(entry["brick"], int(entry.get("rot", 0)))
@@ -419,7 +447,13 @@ func _make_part_row(brick_id: String, color_key: String, count: int) -> PanelCon
 
 
 func update_timer(elapsed_sec: float) -> void:
+	var whole_sec := int(floor(elapsed_sec))
+	if whole_sec == _last_timer_sec:
+		return
+	_last_timer_sec = whole_sec
 	_timer_lbl.text = StudioTheme.format_time(elapsed_sec)
+	if screen_viewport != null and _build_panel.visible:
+		screen_viewport.render_target_update_mode = SubViewport.UPDATE_ONCE
 
 
 func show_celebration(elapsed_sec: float, set_rarity: String, quality_text: String, quality_color: Color, rate_per_sec: int) -> void:
@@ -427,6 +461,8 @@ func show_celebration(elapsed_sec: float, set_rarity: String, quality_text: Stri
 	_build_panel.visible = false
 	_scan_overlay.visible = false
 	_celebrate_panel.visible = true
+	_rendered_set_id = ""
+	_rendered_step = -1
 	if preview_viewport != null:
 		preview_viewport.render_target_update_mode = SubViewport.UPDATE_DISABLED
 	if screen_viewport != null:
@@ -438,3 +474,10 @@ func show_celebration(elapsed_sec: float, set_rarity: String, quality_text: Stri
 	_cel_quality_lbl.text = quality_text
 	_cel_quality_lbl.add_theme_color_override("font_color", quality_color)
 	_cel_rate_lbl.text = "+%d/s" % rate_per_sec
+
+
+func _disable_preview_shadows(node: Node) -> void:
+	if node is GeometryInstance3D:
+		(node as GeometryInstance3D).cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	for c in node.get_children():
+		_disable_preview_shadows(c)

@@ -43,6 +43,43 @@ func _run_all_checks() -> void:
 	assert(main.world._museum_arch_sign.text == "Grand Brick Gallery", "Expected live 3D arch sign rename!")
 	print("  Live Museum Rename ('Grand Brick Gallery') OK!")
 
+	# 3b. Verify Roblox-style [Alt] Mouse Lock/Free toggle + Shop open/close persistence!
+	assert(main.player.mouse_locked == true, "Expected mouse_locked default true!")
+	main._toggle_mouse_lock()
+	assert(main.player.mouse_locked == false, "Expected Alt toggle -> Free mouse!")
+	assert(main.hud._mouse_lock_btn.text == "Free", "Expected HUD button text 'Free'!")
+	main._toggle_mouse_lock()
+	assert(main.player.mouse_locked == true, "Expected Alt toggle -> Locked mouse!")
+	assert(main.hud._mouse_lock_btn.text == "Lock", "Expected HUD button text 'Lock'!")
+	main.modals.open_shop()
+	assert(Input.mouse_mode == Input.MOUSE_MODE_VISIBLE, "Expected visible cursor inside Shop UI!")
+	main.modals.close_modal()
+	assert(main.player.mouse_locked == true, "Expected mouse_locked preserved after closing Shop!")
+	assert(Input.mouse_mode != Input.MOUSE_MODE_VISIBLE, "Expected mouse immediately re-locked on Shop close!")
+	print("  [Alt] Lock/Free toggle + Shop Lock persistence OK!")
+
+	# 3c. Stress-test FULL realistic unboxing (box open -> cut -> chunked pour -> guide scan) on 86-brick Master set!
+	var t0 := Time.get_ticks_msec()
+	main._enter_desk_mode()
+	while main._is_gliding:
+		await get_tree().process_frame
+	if main.modals.is_open():
+		main.modals.close_modal()
+	main.build_station.start_new_set_unboxing("complex_orient_express")
+	await _wait_frames(4)
+	await main.build_station._open_sealed_box()
+	for pi in range(main.build_station._unbox_packs.size()):
+		await main.build_station._cut_brick_pack(main.build_station._unbox_packs[pi])
+		await main.build_station._pour_brick_pack(main.build_station._unbox_packs[pi])
+	await main.build_station._animate_move_booklet_to_ipad()
+	assert(main.build_station.state == BuildStation.State.BUILDING, "Expected BUILDING state after unboxing Orient Express!")
+	assert(main.build_station._tray_items.size() == GameState.get_set("complex_orient_express")["bricks"].size(), "Expected all Orient Express bricks in tray!")
+	var unbox_ms := Time.get_ticks_msec() - t0
+	print("  86-brick Master Complex ('Orient Express') full unbox + chunked pour + guide scan OK (%d ms)!" % unbox_ms)
+	main.build_station.finish_celebration_and_clear()
+	main._enter_walking_mode(false)
+	await _wait_frames(4)
+
 	# 4. SHOT 1: First-Person View of the Upgraded Brick Shop (10 Box-Art Boxes on 2 Shelves + 3 Rotating 3D Counter Models!)
 	main.player.set_control_active(false)
 	main.player.camera.current = true

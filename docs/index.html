@@ -143,7 +143,23 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":12343308,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+// Prevent Alt from stealing browser menu focus (used for Roblox-style Mouse Lock / Free toggle)
+// and prevent right-click context menu when orbiting camera or rotating bricks!
+window.addEventListener('keydown', function (e) {
+	if (e.key === 'Alt' || e.code === 'AltLeft' || e.code === 'AltRight' || e.key === 'Tab') {
+		e.preventDefault();
+	}
+}, { passive: false });
+window.addEventListener('keyup', function (e) {
+	if (e.key === 'Alt' || e.code === 'AltLeft' || e.code === 'AltRight') {
+		e.preventDefault();
+	}
+}, { passive: false });
+window.addEventListener('contextmenu', function (e) {
+	e.preventDefault();
+});
+
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":false,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":12351308,"index.wasm":39514754},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 

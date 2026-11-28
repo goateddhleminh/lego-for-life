@@ -106,10 +106,21 @@ var _cam_kick: float = 0.0
 var _cel_particles: GPUParticles3D
 var _cel_spin_active: bool = false
 
+# Pre-cached unboxing GLB scenes & sparkle texture (prevents mid-unbox disk/parse stalls!)
+var _box_base_scene: PackedScene
+var _box_lid_scene: PackedScene
+var _polybag_scene: PackedScene
+var _tear_strip_scene: PackedScene
+var _guide_booklet_scene: PackedScene
+var _star_sparkle_tex: ImageTexture
+
 
 func setup(p_desk_anchor: Node3D, p_ipad_guide: IPadGuide) -> void:
 	desk_anchor = p_desk_anchor
 	ipad_guide = p_ipad_guide
+
+	if not OS.has_feature("web"):
+		_ensure_unbox_scenes_loaded()
 
 	desk_camera = Camera3D.new()
 	desk_camera.name = "DeskBuildCamera"
@@ -138,14 +149,25 @@ func setup(p_desk_anchor: Node3D, p_ipad_guide: IPadGuide) -> void:
 	_fx_container.position = MAT_LOCAL_POS
 	desk_anchor.add_child(_fx_container)
 
-	_cel_particles = _create_celebration_particles()
-	_cel_particles.emitting = false
-	_fx_container.add_child(_cel_particles)
+	if not OS.has_feature("web"):
+		_cel_particles = _create_celebration_particles()
+		_cel_particles.emitting = false
+		_fx_container.add_child(_cel_particles)
 
 	_reset_camera_view(true)
 
 
+func _ensure_unbox_scenes_loaded() -> void:
+	if _box_base_scene == null:
+		_box_base_scene = load("res://assets/props/lego_box_base.glb")
+		_box_lid_scene = load("res://assets/props/lego_box_lid.glb")
+		_polybag_scene = load("res://assets/props/polybag.glb")
+		_tear_strip_scene = load("res://assets/props/polybag_tear_strip.glb")
+		_guide_booklet_scene = load("res://assets/props/guide_booklet.glb")
+
+
 func enter_desk_view() -> void:
+	_ensure_unbox_scenes_loaded()
 	is_seated = true
 	desk_camera.current = true
 	Input.mouse_mode = Input.MOUSE_MODE_VISIBLE
@@ -310,14 +332,16 @@ func apply_revealed_quality(quality: String, reward: Dictionary) -> void:
 	tw.tween_property(_model_container, "scale", Vector3.ONE * 1.09, 0.16).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 	tw.tween_property(_model_container, "scale", Vector3.ONE, 0.28).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 
-	if _cel_particles.process_material is ParticleProcessMaterial:
-		(_cel_particles.process_material as ParticleProcessMaterial).color = qcol
-	_cel_particles.position = Vector3(0.0, 0.16, 0.0)
-	_cel_particles.emitting = true
+	if _cel_particles != null:
+		if _cel_particles.process_material is ParticleProcessMaterial:
+			(_cel_particles.process_material as ParticleProcessMaterial).color = qcol
+		_cel_particles.position = Vector3(0.0, 0.16, 0.0)
+		_cel_particles.emitting = true
 
 
 func finish_celebration_and_clear() -> void:
-	_cel_particles.emitting = false
+	if _cel_particles != null:
+		_cel_particles.emitting = false
 	_cel_spin_active = false
 	_clear_desk()
 	state = State.IDLE
@@ -330,21 +354,22 @@ func finish_celebration_and_clear() -> void:
 # ============================================================
 
 func _spawn_sealed_box() -> void:
+	_ensure_unbox_scenes_loaded()
 	_box_root = Node3D.new()
 	_box_root.position = Vector3(0.0, 0.30, 0.04)
 	_unbox_container.add_child(_box_root)
 
-	var base_s: PackedScene = load("res://assets/props/lego_box_base.glb")
-	var lid_s: PackedScene = load("res://assets/props/lego_box_lid.glb")
-	var base_n: Node3D = base_s.instantiate()
-	_box_lid = lid_s.instantiate()
+	var base_n: Node3D = _box_base_scene.instantiate()
+	_box_lid = _box_lid_scene.instantiate()
 	_box_lid.position = Vector3(0.0, 0.085, -0.12)
 
+	var is_web := OS.has_feature("web")
 	var box_mat := StandardMaterial3D.new()
 	box_mat.albedo_color = Color(_set_data.get("box_color", "#26843c"))
 	box_mat.roughness = 0.36
-	box_mat.clearcoat_enabled = true
-	box_mat.clearcoat = 0.22
+	if not is_web:
+		box_mat.clearcoat_enabled = true
+		box_mat.clearcoat = 0.22
 	_tint_box_cardboard(base_n, box_mat)
 	_tint_box_cardboard(_box_lid, box_mat)
 
@@ -355,8 +380,9 @@ func _spawn_sealed_box() -> void:
 		var cmat := StandardMaterial3D.new()
 		cmat.albedo_texture = cover_tex
 		cmat.roughness = 0.22
-		cmat.clearcoat_enabled = true
-		cmat.clearcoat = 0.45
+		if not is_web:
+			cmat.clearcoat_enabled = true
+			cmat.clearcoat = 0.45
 		(cover_mi as MeshInstance3D).material_override = cmat
 	else:
 		var lbl := Label3D.new()
@@ -373,6 +399,10 @@ func _spawn_sealed_box() -> void:
 		lbl.outline_modulate = Color("#12110f")
 		lbl.modulate = Color("#efe9de")
 		_box_lid.add_child(lbl)
+
+	if is_web:
+		_sanitize_web_unbox_node(base_n)
+		_sanitize_web_unbox_node(_box_lid)
 
 	_box_root.add_child(base_n)
 	_box_root.add_child(_box_lid)
@@ -394,10 +424,27 @@ func _open_sealed_box() -> void:
 
 	var tw := create_tween()
 	tw.tween_property(_box_lid, "rotation_degrees:x", -118.0, 0.38).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
-	await tw.finished
+
+	# Pre-warm this set's unique brick GLB scenes chunked 2-per-frame WHILE the lid swings open
+	# so unboxing large/complex sets with unseen brick parts NEVER causes a main-thread lag spike!
+	var all_bricks: Array = _set_data.get("bricks", [])
+	var seen_ids: Dictionary = {}
+	var loaded_in_frame := 0
+	for entry in all_bricks:
+		var bid: String = str(entry["brick"])
+		if seen_ids.has(bid):
+			continue
+		seen_ids[bid] = true
+		BrickCatalog.get_brick_scene(bid)
+		loaded_in_frame += 1
+		if loaded_in_frame >= 2:
+			loaded_in_frame = 0
+			await get_tree().process_frame
+
+	if tw.is_running():
+		await tw.finished
 
 	# Split all set bricks across 2, 3, or 4 numbered clear plastic packs based on set complexity!
-	var all_bricks: Array = _set_data.get("bricks", [])
 	var total_n := all_bricks.size()
 	var pack_count := 4 if total_n >= 75 else (3 if total_n >= 49 else 2)
 	var pack_splits: Array = []
@@ -419,8 +466,7 @@ func _open_sealed_box() -> void:
 			Vector3(-0.04, 0.0,  0.11),
 		]
 
-	var bag_s: PackedScene = load("res://assets/props/polybag.glb")
-	var strip_s: PackedScene = load("res://assets/props/polybag_tear_strip.glb")
+	var is_web := OS.has_feature("web")
 	_unbox_packs.clear()
 
 	for p_i in range(pack_count):
@@ -430,18 +476,23 @@ func _open_sealed_box() -> void:
 		pack_root.scale = Vector3.ONE * 0.25
 		_unbox_container.add_child(pack_root)
 
-		var pouch: Node3D = bag_s.instantiate()
-		var strip: Node3D = strip_s.instantiate()
+		var pouch: Node3D = _polybag_scene.instantiate()
+		var strip: Node3D = _tear_strip_scene.instantiate()
+		if is_web:
+			_sanitize_web_unbox_node(pouch)
+			_sanitize_web_unbox_node(strip)
 		pack_root.add_child(pouch)
 		pack_root.add_child(strip)
 
-		# Place 3 real miniature sample bricks visibly inside the clear plastic pack!
+		# Place sample bricks visibly inside the clear plastic pack (2 on Web for silky frames, 3 on Desktop)
 		var indices: Array[int] = []
 		for bi in pack_splits[p_i]:
 			indices.append(bi)
-		for sample_i in range(mini(3, indices.size())):
+		var max_samples := 2 if is_web else 3
+		for sample_i in range(mini(max_samples, indices.size())):
 			var entry: Dictionary = all_bricks[indices[sample_i]]
 			var mini_b := BrickCatalog.instantiate_brick(entry["brick"], entry["color"])
+			_set_shadow_casting(mini_b, false)
 			mini_b.scale = Vector3.ONE * 0.42
 			mini_b.position = Vector3(-0.028 + sample_i * 0.028, 0.015, -0.015 + (sample_i % 2) * 0.026)
 			mini_b.rotation_degrees = Vector3(12.0 * sample_i, 35.0 * sample_i, 0.0)
@@ -478,8 +529,9 @@ func _open_sealed_box() -> void:
 		})
 
 	# Slide out the Printed Instruction Guide Booklet right beside the packs!
-	var book_s: PackedScene = load("res://assets/props/guide_booklet.glb")
-	_guide_booklet_node = book_s.instantiate()
+	_guide_booklet_node = _guide_booklet_scene.instantiate()
+	if is_web:
+		_sanitize_web_unbox_node(_guide_booklet_node)
 	_guide_booklet_node.name = "PrintedGuideBooklet"
 	_guide_booklet_node.position = Vector3(0.0, 0.06, -0.02)
 	_guide_booklet_node.scale = Vector3.ONE * 0.3
@@ -581,14 +633,14 @@ func _pour_brick_pack(pack: Dictionary) -> void:
 	lift_tw.tween_property(pnode, "rotation_degrees", Vector3(0.0, 0.0, 142.0), 0.34).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 	await lift_tw.finished
 
-	# Drop & pour this pack's bricks tumbling right into the organizer tray!
+	# Drop & pour this pack's bricks tumbling right into the organizer tray (chunked 4 bricks/frame for 0 lag)!
 	AudioManager.play_bag_pour_cascade(mini(10, (pack["indices"] as Array).size()))
 	var all_bricks: Array = _set_data.get("bricks", [])
 	var pack_pool: Array[Dictionary] = []
 	for bi in pack["indices"]:
 		var e: Dictionary = all_bricks[bi]
 		pack_pool.append({ "brick": e["brick"], "color": e["color"] })
-	_add_pool_to_tray(pack_pool, true, Vector3(0.04, 0.23, 0.0))
+	await _pour_pool_to_tray_async(pack_pool, Vector3(0.04, 0.23, 0.0))
 
 	# Gentle shake while pouring, then dispose empty wrapper
 	var shake := create_tween()
@@ -691,6 +743,21 @@ func _populate_tray_from_pool(pool: Array[Dictionary], animate_pour: bool) -> vo
 	_add_pool_to_tray(pool, animate_pour, Vector3(0.04, 0.23, 0.0))
 
 
+func _pour_pool_to_tray_async(pool: Array[Dictionary], drop_origin: Vector3) -> void:
+	## Chunk-spawns up to 4 bricks per frame so pouring 25-brick packs into the organizer tray NEVER stutters!
+	var chunk_size := 4
+	var idx := 0
+	while idx < pool.size():
+		var batch: Array[Dictionary] = []
+		var end_i := mini(pool.size(), idx + chunk_size)
+		for i in range(idx, end_i):
+			batch.append(pool[i])
+		_add_pool_to_tray(batch, true, drop_origin)
+		idx = end_i
+		if idx < pool.size():
+			await get_tree().process_frame
+
+
 func _add_pool_to_tray(pool: Array[Dictionary], animate_pour: bool, drop_origin: Vector3) -> void:
 	# Assign each distinct (brick|color) a stable bin 0..7 (reusing existing bin if already present)
 	var group_to_bin: Dictionary = {}
@@ -700,6 +767,7 @@ func _add_pool_to_tray(pool: Array[Dictionary], animate_pour: bool, drop_origin:
 		group_to_bin[k] = int(it["bin_idx"])
 		bin_counts[int(it["bin_idx"])] += 1
 
+	var is_web := OS.has_feature("web")
 	var pour_i := 0
 	for entry in pool:
 		var b_id: String = entry["brick"]
@@ -723,6 +791,9 @@ func _add_pool_to_tray(pool: Array[Dictionary], animate_pour: bool, drop_origin:
 		bin_counts[bin_idx] += 1
 
 		var b_node := BrickCatalog.instantiate_brick(b_id, col)
+		if is_web:
+			# Skip real-time shadows on loose organizer tray bricks on WebGL2 (saves up to 86 shadow draw calls/frame!)
+			_set_shadow_casting(b_node, false)
 		var sz := BrickCatalog.get_brick_size(b_id)
 		var max_dim := maxi(sz.x, sz.z)
 		var tray_scale := 0.52 if max_dim >= 6 else (0.68 if max_dim >= 4 else 0.86)
@@ -738,11 +809,11 @@ func _add_pool_to_tray(pool: Array[Dictionary], animate_pour: bool, drop_origin:
 
 		if animate_pour:
 			b_node.position = drop_origin + Vector3(randf_range(-0.02, 0.02), randf_range(0.0, 0.03), randf_range(-0.02, 0.02))
-			var delay := float(pour_i) * 0.032
+			var delay := float(pour_i) * 0.024
 			var tw := create_tween()
 			tw.tween_interval(delay)
-			tw.tween_property(b_node, "position", rest_pos + Vector3(0.0, 0.07, 0.0), 0.16).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
-			tw.tween_property(b_node, "position", rest_pos, 0.18).set_trans(Tween.TRANS_BOUNCE).set_ease(Tween.EASE_OUT)
+			tw.tween_property(b_node, "position", rest_pos + Vector3(0.0, 0.07, 0.0), 0.14).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+			tw.tween_property(b_node, "position", rest_pos, 0.16).set_trans(Tween.TRANS_BOUNCE).set_ease(Tween.EASE_OUT)
 			pour_i += 1
 		else:
 			b_node.position = rest_pos
@@ -1032,6 +1103,7 @@ func _pick_up_tray_item(item_idx: int) -> void:
 	_held_item = item
 
 	var node: Node3D = item["node"]
+	_set_shadow_casting(node, true)
 	var g_xform := node.global_transform
 	_spawn_impact_ring(g_xform.origin + Vector3(0.0, 0.008, 0.0), 0.065, StudioTheme.ACCENT, 0.22)
 	node.get_parent().remove_child(node)
@@ -1406,6 +1478,15 @@ func _evaluate_blueprint_match() -> Dictionary:
 	if total == 0:
 		return { "matched_indices": [], "matched_count": 0, "total_count": 0, "wrong_count": 0, "is_complete": false }
 
+	# Build O(N) spatial hash of placed bricks (turns 150,000 inner iterations into ~100 hash lookups on 86-brick Master sets!)
+	var placed_by_key: Dictionary = {}
+	for p_idx in range(_placed_bricks.size()):
+		var p := _placed_bricks[p_idx]
+		var pk := "%s|%s|%d|%d|%d|%s" % [p["brick"], p["color"], int(p["gx"]), int(p["gy"]), int(p["gz"]), str(p["attach"])]
+		if not placed_by_key.has(pk):
+			placed_by_key[pk] = []
+		(placed_by_key[pk] as Array).append(p_idx)
+
 	# Gather candidate (dx, dz) offsets so building the set ANYWHERE on the cutting mat is valid!
 	var offsets: Array[Vector2i] = [Vector2i(0, 0)]
 	var anchor: Dictionary = blueprint[0]
@@ -1426,17 +1507,14 @@ func _evaluate_blueprint_match() -> Dictionary:
 			var req_z := int(b["z"]) + off.y
 			var req_rot := int(b.get("rot", 0))
 			var req_att := str(b.get("attach", "top"))
+			var lookup_k := "%s|%s|%d|%d|%d|%s" % [b["brick"], b["color"], req_x, req_y, req_z, req_att]
+			if not placed_by_key.has(lookup_k):
+				continue
 
-			for p_idx in range(_placed_bricks.size()):
+			for p_idx in (placed_by_key[lookup_k] as Array):
 				if used_placed.has(p_idx):
 					continue
 				var p := _placed_bricks[p_idx]
-				if p["brick"] != b["brick"] or p["color"] != b["color"]:
-					continue
-				if int(p["gx"]) != req_x or int(p["gy"]) != req_y or int(p["gz"]) != req_z:
-					continue
-				if str(p["attach"]) != req_att:
-					continue
 				if req_att == "top" and not BrickCatalog.is_rotation_match(b["brick"], int(p["rot"]), req_rot):
 					continue
 				used_placed[p_idx] = true
@@ -1643,6 +1721,8 @@ func _spawn_impact_ring(world_pos: Vector3, max_radius: float, color: Color, dur
 
 
 func _spawn_snap_sparkles(world_pos: Vector3, color: Color) -> void:
+	if OS.has_feature("web"):
+		return
 	var p := GPUParticles3D.new()
 	p.one_shot = true
 	p.explosiveness = 0.94
@@ -1682,6 +1762,8 @@ func _spawn_snap_sparkles(world_pos: Vector3, color: Color) -> void:
 
 func _spawn_celebration_fireworks(world_pos: Vector3, main_color: Color) -> void:
 	## Multi-burst radiant star confetti burst when a completed set reveals its final Quality!
+	if OS.has_feature("web"):
+		return
 	var p := GPUParticles3D.new()
 	p.one_shot = true
 	p.explosiveness = 0.92
@@ -1795,6 +1877,8 @@ func _create_celebration_particles() -> GPUParticles3D:
 
 
 func _make_star_sparkle_texture() -> ImageTexture:
+	if _star_sparkle_tex != null:
+		return _star_sparkle_tex
 	var sz := 32
 	var img := Image.create(sz, sz, false, Image.FORMAT_RGBA8)
 	var half := float(sz) * 0.5
@@ -1807,7 +1891,33 @@ func _make_star_sparkle_texture() -> ImageTexture:
 			var spikes := clampf(1.0 - minf(dx, dy) * 5.2, 0.0, 1.0) * clampf(1.0 - maxf(dx, dy), 0.0, 1.0)
 			var a := clampf(core * core + spikes * 0.95, 0.0, 1.0)
 			img.set_pixel(x, y, Color(1.0, 1.0, 1.0, a))
-	return ImageTexture.create_from_image(img)
+	_star_sparkle_tex = ImageTexture.create_from_image(img)
+	return _star_sparkle_tex
+
+
+func _sanitize_web_unbox_node(node: Node) -> void:
+	if node is GeometryInstance3D:
+		(node as GeometryInstance3D).cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	if node is MeshInstance3D:
+		var mi := node as MeshInstance3D
+		if mi.material_override is StandardMaterial3D:
+			(mi.material_override as StandardMaterial3D).clearcoat_enabled = false
+		if mi.mesh != null:
+			for s in range(mi.mesh.get_surface_count()):
+				var sm := mi.get_active_material(s)
+				if sm is StandardMaterial3D and (sm as StandardMaterial3D).clearcoat_enabled:
+					var dup := (sm as StandardMaterial3D).duplicate() as StandardMaterial3D
+					dup.clearcoat_enabled = false
+					mi.set_surface_override_material(s, dup)
+	for c in node.get_children():
+		_sanitize_web_unbox_node(c)
+
+
+func _set_shadow_casting(node: Node, enabled: bool) -> void:
+	if node is GeometryInstance3D:
+		(node as GeometryInstance3D).cast_shadow = GeometryInstance3D.SHADOW_CASTING_SETTING_ON if enabled else GeometryInstance3D.SHADOW_CASTING_SETTING_OFF
+	for c in node.get_children():
+		_set_shadow_casting(c, enabled)
 
 
 func _tint_box_cardboard(node: Node, mat: Material) -> void:
